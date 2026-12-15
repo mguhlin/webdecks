@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:01.360 --> 00:00:09.120
+Okay, so you can see here that I'm in the comic browser and when I opened a new tab it came
+
+00:00:09.120 --> 00:00:13.620
+up directly to Proplexity because it's ready to go.
+
+00:00:13.620 --> 00:00:19.440
+And I've already pasted in the prompt as well as the photosynthesis information.
+
+00:00:19.440 --> 00:00:23.440
+So I'm going to go ahead and hit it.
+
+00:00:23.440 --> 00:00:28.240
+Notice that while Pro is enabled I have not chosen to do deep research.
+
+00:00:28.240 --> 00:00:31.920
+I'm still using search, web search.
+
+00:00:31.920 --> 00:00:34.560
+This really isn't going to be a lab, although I could certainly
+
+00:00:34.560 --> 00:00:38.480
+turn it into one based on the information here.
+
+00:00:38.480 --> 00:00:40.960
+I can set some sources for research,
+
+00:00:40.960 --> 00:00:45.520
+and I'm just going to do web, maybe academic.
+
+00:00:45.520 --> 00:00:48.000
+But the rest of them don't really apply.
+
+00:00:48.000 --> 00:00:52.200
+So I'm not going to focus on that.
+
+00:00:52.200 --> 00:00:54.760
+I am going to go ahead and use the grok4 just so you
+
+00:00:54.760 --> 00:00:57.480
+can see what it can do.
+
+00:00:57.480 --> 00:01:02.560
+and then I'm not going to attach any files
+
+00:01:02.560 --> 00:01:06.360
+because we're just really differentiating text here.
+
+00:01:06.360 --> 00:01:12.120
+Hit go and it's going to take off and do its thing.
+
+00:01:12.120 --> 00:01:15.480
+Now as you can see it's actually generating an image
+
+00:01:15.480 --> 00:01:18.960
+and it's already starting to put more, I mean it's got a lot of information
+
+00:01:18.960 --> 00:01:24.890
+that it's sort of working its way through.
+
+00:01:24.890 --> 00:01:27.730
+So there's some reasoning definitely going on
+
+00:01:27.730 --> 00:01:32.200
+and we're starting to see the pictures up here.
+
+00:01:32.200 --> 00:01:35.880
+Okay, so it looks like Gronkh was a total failure.
+
+00:01:35.880 --> 00:01:38.020
+It didn't do any of this part,
+
+00:01:38.020 --> 00:01:43.020
+except for the creating this really cute image here.
+
+00:01:45.120 --> 00:01:48.800
+So what we're gonna do is I'm just gonna come back up
+
+00:01:48.800 --> 00:01:50.840
+and where's the copy?
+
+00:01:50.840 --> 00:01:55.600
+I'm gonna copy the query and then paste it in again.
+
+00:01:55.600 --> 00:01:57.840
+And this time I'm going to try a different model
+
+00:01:57.840 --> 00:01:59.740
+because that one just didn't do it.
+
+00:01:59.740 --> 00:02:02.640
+So let me go with Claude Sonnet 4.5 Thinking.
+
+00:02:02.640 --> 00:02:07.920
+It's new at the time that I'm recording this video.
+
+00:02:07.920 --> 00:02:13.260
+And of course you can see here, here's the prompt and then here's all the information.
+
+00:02:13.260 --> 00:02:16.480
+So let's go ahead and try one more time.
+
+00:02:16.480 --> 00:02:24.230
+Okay, as you can see, you start to see here that Claude did come up with a much better
+
+00:02:24.230 --> 00:02:26.830
+result than Grock.
+
+00:02:26.830 --> 00:02:30.550
+We see in version 1 for third grade level struggling readers.
+
+00:02:30.550 --> 00:02:37.350
+It has the headers, it has information, there's generated image, and has what plants need,
+
+00:02:37.350 --> 00:02:39.350
+what plants make, where this happens.
+
+00:02:39.350 --> 00:02:44.670
+And of course this is, you know, here's our simple glossary.
+
+00:02:44.670 --> 00:02:50.630
+All the definitions come from kids Britannica, it appears, and center point schools.
+
+00:02:50.630 --> 00:02:57.350
+And then the seventh grade level is a little bit more complex.
+
+00:02:57.350 --> 00:03:00.350
+The words are in the glossary a little bit tougher.
+
+00:03:00.350 --> 00:03:03.350
+And then we get to advanced level with scientific terminology.
+
+00:03:03.350 --> 00:03:09.110
+We've got a biochemical overview of photosynthesis and more.
+
+00:03:09.110 --> 00:03:13.070
+So there's a pretty heavy duty vocabulary list.
+
+00:03:13.070 --> 00:03:16.530
+Who knew that photosynthesis was this tough?
+
+00:03:16.530 --> 00:03:26.010
+So at this point we could choose to copy it and then paste it into something or you can
+
+00:03:26.010 --> 00:03:29.970
+probably see that there are just different options like generate flashcards or quiz me
+
+00:03:29.970 --> 00:03:31.510
+on the topic.
+
+00:03:31.510 --> 00:03:46.320
+So if I click on generate flashcards it's going to come up with the flashcards and at
+
+00:03:46.320 --> 00:03:51.960
+this point what we could do is we could say now we would turn this into a lab and
+
+00:03:51.960 --> 00:04:07.030
+And we would say please create self-study flash cards using the information above.
+
+00:04:07.030 --> 00:04:12.950
+And it's just going to keep on going with developing the self-study flash cards.
+
+00:04:12.950 --> 00:04:19.310
+Now this is where other tools like notebook L.M. are really ahead because here you have
+
+00:04:19.310 --> 00:04:23.630
+to give it the right prompt to get it to generate the flash cards, but a notebook
+
+00:04:23.630 --> 00:04:28.950
+KLM is going to already have that ready to go for you.
+
+00:04:28.950 --> 00:04:32.870
+You just click a button and it will take off on its own.
+
+00:04:32.870 --> 00:04:36.630
+So in a way it is a pre-created flash card.
+
+00:04:36.630 --> 00:04:46.600
+Okay, so it looks like it has created some flash cards and because I didn't provide a
+
+00:04:46.600 --> 00:04:51.560
+specific prompt to say make this into a quiz I can take or a flash card quiz it didn't
+
+00:04:51.560 --> 00:04:53.560
+do it.
