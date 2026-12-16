@@ -1,0 +1,1668 @@
+[
+  {
+    "number": 1,
+    "originalSlug": "paths",
+    "canonicalNumber": 1,
+    "title": "PATHS",
+    "href": "../decks/paths.html"
+  },
+  {
+    "number": 2,
+    "originalSlug": "10tips-office365-80f85ad",
+    "canonicalNumber": 2,
+    "title": "Office 365 Classroom Practices",
+    "href": "decks/10tips-office365-80f85ad.html"
+  },
+  {
+    "number": 3,
+    "originalSlug": "10tips-office365-50588f9",
+    "canonicalNumber": 2,
+    "title": "Office 365 Classroom Practices",
+    "href": "decks/10tips-office365-80f85ad.html"
+  },
+  {
+    "number": 4,
+    "originalSlug": "10x-your-productivity-top-ai-tools-for-2024-d5c7fe2",
+    "canonicalNumber": 4,
+    "title": "10X Your Productivity Top AI Tools for 2024",
+    "href": "decks/10x-your-productivity-top-ai-tools-for-2024-d5c7fe2.html"
+  },
+  {
+    "number": 5,
+    "originalSlug": "2016-image-editing-81da0a9",
+    "canonicalNumber": 5,
+    "title": "Image Editing",
+    "href": "decks/2016-image-editing-81da0a9.html"
+  },
+  {
+    "number": 6,
+    "originalSlug": "2025-byoks-ed7dc2c",
+    "canonicalNumber": 6,
+    "title": "2025 BYOKS",
+    "href": "decks/2025-byoks-ed7dc2c.html"
+  },
+  {
+    "number": 7,
+    "originalSlug": "2025-setting-up-local-ai-3041114",
+    "canonicalNumber": 8,
+    "title": "2025 Setting Up Local AI",
+    "href": "decks/2025-setting-up-local-ai-b517899.html"
+  },
+  {
+    "number": 8,
+    "originalSlug": "2025-setting-up-local-ai-b517899",
+    "canonicalNumber": 8,
+    "title": "2025 Setting Up Local AI",
+    "href": "decks/2025-setting-up-local-ai-b517899.html"
+  },
+  {
+    "number": 9,
+    "originalSlug": "24-unlocking-the-mind-translating-brain-science-into-better-teaching-10ff4e7",
+    "canonicalNumber": 9,
+    "title": "Unlocking the Mind - Translating Brain Science into Better Teaching",
+    "href": "decks/24-unlocking-the-mind-translating-brain-science-into-better-teaching-10ff4e7.html"
+  },
+  {
+    "number": 10,
+    "originalSlug": "24-unlocking-the-mind-translating-brain-science-into-better-teaching-58f8eec",
+    "canonicalNumber": 9,
+    "title": "Unlocking the Mind - Translating Brain Science into Better Teaching",
+    "href": "decks/24-unlocking-the-mind-translating-brain-science-into-better-teaching-10ff4e7.html"
+  },
+  {
+    "number": 11,
+    "originalSlug": "3-guideposts-to-align-teaching-and-tech-46bfc9a",
+    "canonicalNumber": 11,
+    "title": "3 Guideposts to Align Teaching and Tech",
+    "href": "decks/3-guideposts-to-align-teaching-and-tech-46bfc9a.html"
+  },
+  {
+    "number": 12,
+    "originalSlug": "3-keys-to-ai-prompt-engineering-4ead2bb",
+    "canonicalNumber": 12,
+    "title": "3 Keys to AI Prompt Engineering",
+    "href": "decks/3-keys-to-ai-prompt-engineering-4ead2bb.html"
+  },
+  {
+    "number": 13,
+    "originalSlug": "3little-pigs-story-e25877e",
+    "canonicalNumber": 13,
+    "title": "3Little Pigs Story",
+    "href": "decks/3little-pigs-story-e25877e.html"
+  },
+  {
+    "number": 14,
+    "originalSlug": "3steps-to-leverage-techfor-ells-c688a23",
+    "canonicalNumber": 15,
+    "title": "Three Steps to Use Technology with English Learners",
+    "href": "decks/3steps-to-leverage-techfor-ells-0500c45.html"
+  },
+  {
+    "number": 15,
+    "originalSlug": "3steps-to-leverage-techfor-ells-0500c45",
+    "canonicalNumber": 15,
+    "title": "Three Steps to Use Technology with English Learners",
+    "href": "decks/3steps-to-leverage-techfor-ells-0500c45.html"
+  },
+  {
+    "number": 16,
+    "originalSlug": "5-ways-padlet-ai-transforms-classroom-collaboration-5ee9ccd",
+    "canonicalNumber": 16,
+    "title": "5 Ways Padlet AI Transforms Classroom Collaboration",
+    "href": "decks/5-ways-padlet-ai-transforms-classroom-collaboration-5ee9ccd.html"
+  },
+  {
+    "number": 17,
+    "originalSlug": "advanced-ai-for-association-staff-ec3dbd8",
+    "canonicalNumber": 17,
+    "title": "Advanced AI for Association Staff",
+    "href": "decks/advanced-ai-for-association-staff-ec3dbd8.html"
+  },
+  {
+    "number": 18,
+    "originalSlug": "ai-chatbot-showdown-b0225d2",
+    "canonicalNumber": 18,
+    "title": "AI Chatbot Showdown",
+    "href": "decks/ai-chatbot-showdown-b0225d2.html"
+  },
+  {
+    "number": 19,
+    "originalSlug": "ai-classroom-assistants-supercharge-your-teaching-a13cb0a",
+    "canonicalNumber": 19,
+    "title": "AI Classroom Assistants Supercharge Your Teaching",
+    "href": "decks/ai-classroom-assistants-supercharge-your-teaching-a13cb0a.html"
+  },
+  {
+    "number": 20,
+    "originalSlug": "ai-dice-debrief-2971cf6",
+    "canonicalNumber": 20,
+    "title": "AI DIce Debrief",
+    "href": "decks/ai-dice-debrief-2971cf6.html"
+  },
+  {
+    "number": 21,
+    "originalSlug": "ai-guiderails-79651fc",
+    "canonicalNumber": 21,
+    "title": "AI Guiderails",
+    "href": "decks/ai-guiderails-79651fc.html"
+  },
+  {
+    "number": 22,
+    "originalSlug": "ai-in-education-journey-intro-4a4c1db",
+    "canonicalNumber": 22,
+    "title": "AI in Education Journey Intro",
+    "href": "decks/ai-in-education-journey-intro-4a4c1db.html"
+  },
+  {
+    "number": 23,
+    "originalSlug": "ai-in-education-leveraging-solo-taxonomy-for-deeper-learning-9218f54",
+    "canonicalNumber": 23,
+    "title": "AI in Education Leveraging SOLO Taxonomy for Deeper Learning",
+    "href": "decks/ai-in-education-leveraging-solo-taxonomy-for-deeper-learning-9218f54.html"
+  },
+  {
+    "number": 24,
+    "originalSlug": "ai-in-education-planning-privacy-and-responsible-adoption-8524099",
+    "canonicalNumber": 24,
+    "title": "AI in Education Planning Privacy and Responsible Adoption",
+    "href": "decks/ai-in-education-planning-privacy-and-responsible-adoption-8524099.html"
+  },
+  {
+    "number": 25,
+    "originalSlug": "ai-in-office-operations-and-strategic-planning-df434f4",
+    "canonicalNumber": 25,
+    "title": "AI in Office Operations and Strategic Planning",
+    "href": "decks/ai-in-office-operations-and-strategic-planning-df434f4.html"
+  },
+  {
+    "number": 26,
+    "originalSlug": "ai-intro-0579098",
+    "canonicalNumber": 26,
+    "title": "AI Intro",
+    "href": "decks/ai-intro-0579098.html"
+  },
+  {
+    "number": 27,
+    "originalSlug": "ai-knowledge-stack-composition-620a5ba",
+    "canonicalNumber": 27,
+    "title": "AI Knowledge Stack Composition",
+    "href": "decks/ai-knowledge-stack-composition-620a5ba.html"
+  },
+  {
+    "number": 28,
+    "originalSlug": "ai-policy-for-georgetown-isd-embracing-innovation-responsibly-a850d77",
+    "canonicalNumber": 28,
+    "title": "AI Policy for Georgetown ISD Embracing Innovation Responsibly",
+    "href": "decks/ai-policy-for-georgetown-isd-embracing-innovation-responsibly-a850d77.html"
+  },
+  {
+    "number": 29,
+    "originalSlug": "ai-powered-data-visualization-in-education-094d9ec",
+    "canonicalNumber": 29,
+    "title": "AI Powered Data Visualization in Education",
+    "href": "decks/ai-powered-data-visualization-in-education-094d9ec.html"
+  },
+  {
+    "number": 30,
+    "originalSlug": "ai-prompting-guide-42aae39",
+    "canonicalNumber": 30,
+    "title": "AI Prompting Guide",
+    "href": "decks/ai-prompting-guide-42aae39.html"
+  },
+  {
+    "number": 31,
+    "originalSlug": "ai-six-step-problem-solving-process-1fe9b6e",
+    "canonicalNumber": 31,
+    "title": "AI Six Step Problem Solving Process",
+    "href": "decks/ai-six-step-problem-solving-process-1fe9b6e.html"
+  },
+  {
+    "number": 32,
+    "originalSlug": "ai-tools-for-education-with-sample-classroom-uses-e49d0f1",
+    "canonicalNumber": 32,
+    "title": "AI Tools for Education with Sample Classroom Uses",
+    "href": "decks/ai-tools-for-education-with-sample-classroom-uses-e49d0f1.html"
+  },
+  {
+    "number": 33,
+    "originalSlug": "ai-tools-for-it-professionals-bf160b2",
+    "canonicalNumber": 33,
+    "title": "AI Tools for IT Professionals",
+    "href": "decks/ai-tools-for-it-professionals-bf160b2.html"
+  },
+  {
+    "number": 34,
+    "originalSlug": "ai-tools-revolutionizing-the-texas-land-title-industry-ce3bcaa",
+    "canonicalNumber": 34,
+    "title": "AI Tools Revolutionizing the Texas Land Title Industry",
+    "href": "decks/ai-tools-revolutionizing-the-texas-land-title-industry-ce3bcaa.html"
+  },
+  {
+    "number": 35,
+    "originalSlug": "ai-udl-ai-boosts-learning-1b7f922",
+    "canonicalNumber": 35,
+    "title": "AI UDL - AI Boosts Learning",
+    "href": "decks/ai-udl-ai-boosts-learning-1b7f922.html"
+  },
+  {
+    "number": 36,
+    "originalSlug": "ai-empowered-educator-fc52acc",
+    "canonicalNumber": 36,
+    "title": "AI-Empowered Educator",
+    "href": "decks/ai-empowered-educator-fc52acc.html"
+  },
+  {
+    "number": 37,
+    "originalSlug": "ai-powered-activities-and-tools-deb1bb5",
+    "canonicalNumber": 37,
+    "title": "AI-Powered Activities and Tools",
+    "href": "decks/ai-powered-activities-and-tools-deb1bb5.html"
+  },
+  {
+    "number": 38,
+    "originalSlug": "ai-powered-brain-breaks-and-bell-ringers-52221e0",
+    "canonicalNumber": 38,
+    "title": "AI-Powered Brain Breaks and Bell Ringers",
+    "href": "decks/ai-powered-brain-breaks-and-bell-ringers-52221e0.html"
+  },
+  {
+    "number": 39,
+    "originalSlug": "ai-powered-brain-breaks-and-bell-ringers-four-corners-d5df2b7",
+    "canonicalNumber": 39,
+    "title": "AI-Powered Brain Breaks and Bell Ringers Four Corners",
+    "href": "decks/ai-powered-brain-breaks-and-bell-ringers-four-corners-d5df2b7.html"
+  },
+  {
+    "number": 40,
+    "originalSlug": "ai-powered-pdf-summaries-1661ad0",
+    "canonicalNumber": 40,
+    "title": "AI-Powered PDF Summaries",
+    "href": "decks/ai-powered-pdf-summaries-1661ad0.html"
+  },
+  {
+    "number": 41,
+    "originalSlug": "ai-s-place-in-education-as-a-personal-tutor-302413d",
+    "canonicalNumber": 41,
+    "title": "AI’s Place in Education as a Personal Tutor",
+    "href": "decks/ai-s-place-in-education-as-a-personal-tutor-302413d.html"
+  },
+  {
+    "number": 42,
+    "originalSlug": "aldo-amazing-lesson-design-outline-v2-bd1f4b4",
+    "canonicalNumber": 42,
+    "title": "ALDO - Amazing Lesson Design Outline v2",
+    "href": "decks/aldo-amazing-lesson-design-outline-v2-bd1f4b4.html"
+  },
+  {
+    "number": 43,
+    "originalSlug": "apro-22025-lunch-and-learn-4ae6b27",
+    "canonicalNumber": 43,
+    "title": "APRO 22025 Lunch and Learn",
+    "href": "decks/apro-22025-lunch-and-learn-4ae6b27.html"
+  },
+  {
+    "number": 44,
+    "originalSlug": "apro-seven-step-playbook-for-ai-driven-strategy-in-rent-to-own-26a58e1",
+    "canonicalNumber": 44,
+    "title": "APRO Seven Step Playbook for AI Driven Strategy in Rent to Own",
+    "href": "decks/apro-seven-step-playbook-for-ai-driven-strategy-in-rent-to-own-26a58e1.html"
+  },
+  {
+    "number": 45,
+    "originalSlug": "assessing-classroom-technology-usage-6b278fa",
+    "canonicalNumber": 45,
+    "title": "Assessing Classroom Technology Usage",
+    "href": "decks/assessing-classroom-technology-usage-6b278fa.html"
+  },
+  {
+    "number": 46,
+    "originalSlug": "atle-byod-criteria-72975b7",
+    "canonicalNumber": 46,
+    "title": "ATLE BYOD Criteria",
+    "href": "decks/atle-byod-criteria-72975b7.html"
+  },
+  {
+    "number": 47,
+    "originalSlug": "atle-surviving-a-byod-implementation-417dcf6",
+    "canonicalNumber": 47,
+    "title": "ATLE Surviving a BYOD Implementation",
+    "href": "decks/atle-surviving-a-byod-implementation-417dcf6.html"
+  },
+  {
+    "number": 48,
+    "originalSlug": "bea-connected-learner-943c407",
+    "canonicalNumber": 48,
+    "title": "Bea Connected Learner",
+    "href": "decks/bea-connected-learner-943c407.html"
+  },
+  {
+    "number": 49,
+    "originalSlug": "before-we-begin-820abba",
+    "canonicalNumber": 49,
+    "title": "Before We Begin",
+    "href": "decks/before-we-begin-820abba.html"
+  },
+  {
+    "number": 50,
+    "originalSlug": "benefits-of-kiwix-for-education-34c73fe",
+    "canonicalNumber": 50,
+    "title": "Benefits of Kiwix for Education",
+    "href": "decks/benefits-of-kiwix-for-education-34c73fe.html"
+  },
+  {
+    "number": 51,
+    "originalSlug": "beyond-the-ai-myths-and-hype-360f088",
+    "canonicalNumber": 51,
+    "title": "Beyond the AI Myths and Hype",
+    "href": "decks/beyond-the-ai-myths-and-hype-360f088.html"
+  },
+  {
+    "number": 52,
+    "originalSlug": "birds-of-a-feather-50688a1",
+    "canonicalNumber": 53,
+    "title": "Birds of a Feather 2016",
+    "href": "decks/birds-of-a-feather-2016-f5c29cf.html"
+  },
+  {
+    "number": 53,
+    "originalSlug": "birds-of-a-feather-2016-f5c29cf",
+    "canonicalNumber": 53,
+    "title": "Birds of a Feather 2016",
+    "href": "decks/birds-of-a-feather-2016-f5c29cf.html"
+  },
+  {
+    "number": 54,
+    "originalSlug": "blended-learning-f4d53bb",
+    "canonicalNumber": 55,
+    "title": "Blended Learning",
+    "href": "decks/blended-learning-97ac0c7.html"
+  },
+  {
+    "number": 55,
+    "originalSlug": "blended-learning-97ac0c7",
+    "canonicalNumber": 55,
+    "title": "Blended Learning",
+    "href": "decks/blended-learning-97ac0c7.html"
+  },
+  {
+    "number": 56,
+    "originalSlug": "boodle-box-ai-coupon-430bac1",
+    "canonicalNumber": 56,
+    "title": "Boodle Box AI Coupon",
+    "href": "decks/boodle-box-ai-coupon-430bac1.html"
+  },
+  {
+    "number": 57,
+    "originalSlug": "boodle-box-image-models-39e6e1b",
+    "canonicalNumber": 57,
+    "title": "Boodle Box Image Models",
+    "href": "decks/boodle-box-image-models-39e6e1b.html"
+  },
+  {
+    "number": 58,
+    "originalSlug": "boost-productivity-with-cutting-edge-ai-tools-5f90f9d",
+    "canonicalNumber": 58,
+    "title": "Boost Productivity with Cutting Edge AI Tools",
+    "href": "decks/boost-productivity-with-cutting-edge-ai-tools-5f90f9d.html"
+  },
+  {
+    "number": 59,
+    "originalSlug": "boost-productivity-with-cutting-edge-ai-tools-1-831cf30",
+    "canonicalNumber": 58,
+    "title": "Boost Productivity with Cutting Edge AI Tools",
+    "href": "decks/boost-productivity-with-cutting-edge-ai-tools-5f90f9d.html"
+  },
+  {
+    "number": 60,
+    "originalSlug": "bruce-l-l-template-3d41755",
+    "canonicalNumber": 5,
+    "title": "Image Editing",
+    "href": "decks/2016-image-editing-81da0a9.html"
+  },
+  {
+    "number": 61,
+    "originalSlug": "build-vocabulary-skills-with-videos-317fcea",
+    "canonicalNumber": 61,
+    "title": "Build Vocabulary Skills with Videos",
+    "href": "decks/build-vocabulary-skills-with-videos-317fcea.html"
+  },
+  {
+    "number": 62,
+    "originalSlug": "building-a-technology-vision-and-plan-aee8de5",
+    "canonicalNumber": 62,
+    "title": "Building a Technology Vision and Plan",
+    "href": "decks/building-a-technology-vision-and-plan-aee8de5.html"
+  },
+  {
+    "number": 63,
+    "originalSlug": "building-a-technology-vision-and-plan-3-27-2012-bruce-7abf97a",
+    "canonicalNumber": 63,
+    "title": "Building a Technology Vision and Plan 3 27 2012 Bruce",
+    "href": "decks/building-a-technology-vision-and-plan-3-27-2012-bruce-7abf97a.html"
+  },
+  {
+    "number": 64,
+    "originalSlug": "building-a-technology-vision-and-plan-1-e415cf1",
+    "canonicalNumber": 62,
+    "title": "Building a Technology Vision and Plan",
+    "href": "decks/building-a-technology-vision-and-plan-aee8de5.html"
+  },
+  {
+    "number": 65,
+    "originalSlug": "building-better-schools-together-2652a8f",
+    "canonicalNumber": 65,
+    "title": "Building Better Schools Together",
+    "href": "decks/building-better-schools-together-2652a8f.html"
+  },
+  {
+    "number": 66,
+    "originalSlug": "cer-claim-evidence-response-with-observation-log-and-sentence-stems-cb7e90b",
+    "canonicalNumber": 66,
+    "title": "CER - Claim Evidence Response with Observation Log and Sentence Stems",
+    "href": "decks/cer-claim-evidence-response-with-observation-log-and-sentence-stems-cb7e90b.html"
+  },
+  {
+    "number": 67,
+    "originalSlug": "cer-four-corners-bd3e526",
+    "canonicalNumber": 67,
+    "title": "CER Four Corners",
+    "href": "decks/cer-four-corners-bd3e526.html"
+  },
+  {
+    "number": 68,
+    "originalSlug": "cer-lesson-plan-and-activity-for-3rd-graders-presentation-71eb1e0",
+    "canonicalNumber": 68,
+    "title": "CER Lesson Plan and Activity for 3rd Graders - Presentation",
+    "href": "decks/cer-lesson-plan-and-activity-for-3rd-graders-presentation-71eb1e0.html"
+  },
+  {
+    "number": 69,
+    "originalSlug": "cer-planner-with-sentence-stems-c001db3",
+    "canonicalNumber": 69,
+    "title": "CER Planner with Sentence Stems",
+    "href": "decks/cer-planner-with-sentence-stems-c001db3.html"
+  },
+  {
+    "number": 70,
+    "originalSlug": "chatbot-prompt-suggestions-5d82be2",
+    "canonicalNumber": 70,
+    "title": "Chatbot Prompt Suggestions",
+    "href": "decks/chatbot-prompt-suggestions-5d82be2.html"
+  },
+  {
+    "number": 71,
+    "originalSlug": "chatbots-your-new-teaching-assistants-d5bc2db",
+    "canonicalNumber": 71,
+    "title": "Chatbots Your New Teaching Assistants",
+    "href": "decks/chatbots-your-new-teaching-assistants-d5bc2db.html"
+  },
+  {
+    "number": 72,
+    "originalSlug": "chromebook-academy-blue-410d18c",
+    "canonicalNumber": 72,
+    "title": "Chromebook Academy blue",
+    "href": "decks/chromebook-academy-blue-410d18c.html"
+  },
+  {
+    "number": 73,
+    "originalSlug": "clearer-pearl-cer-posters-84fdbaa",
+    "canonicalNumber": 73,
+    "title": "CLEARER, PEARL, CER Posters",
+    "href": "decks/clearer-pearl-cer-posters-84fdbaa.html"
+  },
+  {
+    "number": 74,
+    "originalSlug": "coaching-strategies-that-work-33718f6",
+    "canonicalNumber": 74,
+    "title": "Coaching Strategies That Work",
+    "href": "decks/coaching-strategies-that-work-33718f6.html"
+  },
+  {
+    "number": 75,
+    "originalSlug": "coding-for-everyone-cbd1c9e",
+    "canonicalNumber": 75,
+    "title": "Coding For Everyone",
+    "href": "decks/coding-for-everyone-cbd1c9e.html"
+  },
+  {
+    "number": 76,
+    "originalSlug": "collab-grant-writing-4d1738c",
+    "canonicalNumber": 76,
+    "title": "Collab Grant Writing",
+    "href": "decks/collab-grant-writing-4d1738c.html"
+  },
+  {
+    "number": 77,
+    "originalSlug": "collab-grant-writing-a7ae71c",
+    "canonicalNumber": 76,
+    "title": "Collab Grant Writing",
+    "href": "decks/collab-grant-writing-4d1738c.html"
+  },
+  {
+    "number": 78,
+    "originalSlug": "collab-one-note-magic-50e7f17",
+    "canonicalNumber": 78,
+    "title": "Collab One Note Magic",
+    "href": "decks/collab-one-note-magic-50e7f17.html"
+  },
+  {
+    "number": 79,
+    "originalSlug": "continuum-of-agreement-36bf93a",
+    "canonicalNumber": 79,
+    "title": "Continuum of Agreement",
+    "href": "decks/continuum-of-agreement-36bf93a.html"
+  },
+  {
+    "number": 80,
+    "originalSlug": "cover-page-reciprocal-teaching-47304bb",
+    "canonicalNumber": 80,
+    "title": "Cover Page Reciprocal Teaching",
+    "href": "decks/cover-page-reciprocal-teaching-47304bb.html"
+  },
+  {
+    "number": 81,
+    "originalSlug": "critical-thinking-47f2cd8",
+    "canonicalNumber": 81,
+    "title": "Critical Thinking",
+    "href": "decks/critical-thinking-47f2cd8.html"
+  },
+  {
+    "number": 82,
+    "originalSlug": "cto-areas-of-concern-9e4ff55",
+    "canonicalNumber": 82,
+    "title": "CTO Areas of Concern",
+    "href": "decks/cto-areas-of-concern-9e4ff55.html"
+  },
+  {
+    "number": 83,
+    "originalSlug": "cto-journey-roadmap-0077358",
+    "canonicalNumber": 83,
+    "title": "CTO Journey -Roadmap",
+    "href": "decks/cto-journey-roadmap-0077358.html"
+  },
+  {
+    "number": 84,
+    "originalSlug": "cto-journey-disaster-recovery-bd33cec",
+    "canonicalNumber": 84,
+    "title": "CTO Journey Disaster Recovery",
+    "href": "decks/cto-journey-disaster-recovery-bd33cec.html"
+  },
+  {
+    "number": 85,
+    "originalSlug": "cto-journey-session-handouts-cover-8b69bfb",
+    "canonicalNumber": 85,
+    "title": "CTO Journey Session Handouts Cover",
+    "href": "decks/cto-journey-session-handouts-cover-8b69bfb.html"
+  },
+  {
+    "number": 86,
+    "originalSlug": "cto-journey-steps-to-success-634af0b",
+    "canonicalNumber": 86,
+    "title": "CTO Journey Steps to Success",
+    "href": "decks/cto-journey-steps-to-success-634af0b.html"
+  },
+  {
+    "number": 87,
+    "originalSlug": "ctrl-alt-teach-rebooting-higher-ed-with-ai-e170a27",
+    "canonicalNumber": 87,
+    "title": "Ctrl+Alt+Teach Rebooting Higher Ed with AI",
+    "href": "decks/ctrl-alt-teach-rebooting-higher-ed-with-ai-e170a27.html"
+  },
+  {
+    "number": 88,
+    "originalSlug": "customer-service-esc9-bc47b49",
+    "canonicalNumber": 130,
+    "title": "High Tech High Touch Customer Service",
+    "href": "decks/high-tech-high-touch-customer-service-d7efa84.html"
+  },
+  {
+    "number": 89,
+    "originalSlug": "cutting-edge-courses-for-k-16-educators-c70cf48",
+    "canonicalNumber": 89,
+    "title": "Cutting Edge Courses for K 16 Educators",
+    "href": "decks/cutting-edge-courses-for-k-16-educators-c70cf48.html"
+  },
+  {
+    "number": 90,
+    "originalSlug": "dangerous-thinker-checklist-a873cff",
+    "canonicalNumber": 90,
+    "title": "Dangerous Thinker Checklist",
+    "href": "decks/dangerous-thinker-checklist-a873cff.html"
+  },
+  {
+    "number": 91,
+    "originalSlug": "deal-tree-think-models-3c8e27f",
+    "canonicalNumber": 91,
+    "title": "DEAL, TREE, THINK Models",
+    "href": "decks/deal-tree-think-models-3c8e27f.html"
+  },
+  {
+    "number": 92,
+    "originalSlug": "digital-ebooks-five-step-process-storyboards-113e05d",
+    "canonicalNumber": 92,
+    "title": "Digital Ebooks - Five Step Process - Storyboards",
+    "href": "decks/digital-ebooks-five-step-process-storyboards-113e05d.html"
+  },
+  {
+    "number": 93,
+    "originalSlug": "draw-charts-v1-52a5814",
+    "canonicalNumber": 93,
+    "title": "Draw Charts v1",
+    "href": "decks/draw-charts-v1-52a5814.html"
+  },
+  {
+    "number": 94,
+    "originalSlug": "ecto-e-newsletter-tech-buzz-issue-1-august-2015-594329d",
+    "canonicalNumber": 94,
+    "title": "ECTO e Newsletter Tech Buzz Issue #1 August, 2015",
+    "href": "decks/ecto-e-newsletter-tech-buzz-issue-1-august-2015-594329d.html"
+  },
+  {
+    "number": 95,
+    "originalSlug": "ecto-e-newsletter-tech-buzz-issue-2-august-2015-52839f0",
+    "canonicalNumber": 95,
+    "title": "ECTO e Newsletter Tech Buzz Issue #2 August, 2015",
+    "href": "decks/ecto-e-newsletter-tech-buzz-issue-2-august-2015-52839f0.html"
+  },
+  {
+    "number": 96,
+    "originalSlug": "eduaide-ai-monthly-pricing-c0477b4",
+    "canonicalNumber": 96,
+    "title": "Eduaide.ai Monthly Pricing",
+    "href": "decks/eduaide-ai-monthly-pricing-c0477b4.html"
+  },
+  {
+    "number": 97,
+    "originalSlug": "effective-learning-strategies-you-can-use-with-ai-8543040",
+    "canonicalNumber": 97,
+    "title": "Effective Learning Strategies You Can Use with AI",
+    "href": "decks/effective-learning-strategies-you-can-use-with-ai-8543040.html"
+  },
+  {
+    "number": 98,
+    "originalSlug": "eiir-a-coaching-cycle-af16d42",
+    "canonicalNumber": 98,
+    "title": "EIIR A Coaching Cycle",
+    "href": "decks/eiir-a-coaching-cycle-af16d42.html"
+  },
+  {
+    "number": 99,
+    "originalSlug": "eiir-a-coaching-cycle-c05aa32",
+    "canonicalNumber": 98,
+    "title": "EIIR A Coaching Cycle",
+    "href": "decks/eiir-a-coaching-cycle-af16d42.html"
+  },
+  {
+    "number": 100,
+    "originalSlug": "empowering-parents-ai-and-internet-safety-for-families-5a32238",
+    "canonicalNumber": 100,
+    "title": "Empowering Parents AI and Internet Safety for Families",
+    "href": "decks/empowering-parents-ai-and-internet-safety-for-families-5a32238.html"
+  },
+  {
+    "number": 101,
+    "originalSlug": "environmental-scan-d12553b",
+    "canonicalNumber": 101,
+    "title": "Environmental Scan",
+    "href": "decks/environmental-scan-d12553b.html"
+  },
+  {
+    "number": 102,
+    "originalSlug": "essential-learning-expectations-eles-5cc6e7a",
+    "canonicalNumber": 102,
+    "title": "Essential Learning Expectations (ELEs)",
+    "href": "decks/essential-learning-expectations-eles-5cc6e7a.html"
+  },
+  {
+    "number": 103,
+    "originalSlug": "essential-learning-expectations-eles-for-ai-in-education-d674705",
+    "canonicalNumber": 103,
+    "title": "Essential Learning Expectations (ELEs) for AI in Education",
+    "href": "decks/essential-learning-expectations-eles-for-ai-in-education-d674705.html"
+  },
+  {
+    "number": 104,
+    "originalSlug": "etc-pre-con-preso-fostering-literacy-w-stw-cc98438",
+    "canonicalNumber": 114,
+    "title": "Fostering Literacy w STW",
+    "href": "decks/fostering-literacy-w-stw-40bcc0e.html"
+  },
+  {
+    "number": 105,
+    "originalSlug": "etc24-reciprocal-teaching-9f2e0b4",
+    "canonicalNumber": 191,
+    "title": "Reciprocal Teaching",
+    "href": "decks/reciprocal-teaching-7724874.html"
+  },
+  {
+    "number": 106,
+    "originalSlug": "examples-assessments-0cfaeca",
+    "canonicalNumber": 106,
+    "title": "Examples Assessments",
+    "href": "decks/examples-assessments-0cfaeca.html"
+  },
+  {
+    "number": 107,
+    "originalSlug": "excerpt-ai-chatbots-3-2-1-ideas-6d41043",
+    "canonicalNumber": 107,
+    "title": "Excerpt AI Chatbots 3-2-1 Ideas",
+    "href": "decks/excerpt-ai-chatbots-3-2-1-ideas-6d41043.html"
+  },
+  {
+    "number": 108,
+    "originalSlug": "exit-ticket-ad3575c",
+    "canonicalNumber": 108,
+    "title": "Exit Ticket",
+    "href": "decks/exit-ticket-ad3575c.html"
+  },
+  {
+    "number": 109,
+    "originalSlug": "exit-ticket-1-b7be8c5",
+    "canonicalNumber": 108,
+    "title": "Exit Ticket",
+    "href": "decks/exit-ticket-ad3575c.html"
+  },
+  {
+    "number": 110,
+    "originalSlug": "five-easy-steps-ai-voice-assistants-ffabcdb",
+    "canonicalNumber": 110,
+    "title": "Five Easy Steps - AI Voice Assistants",
+    "href": "decks/five-easy-steps-ai-voice-assistants-ffabcdb.html"
+  },
+  {
+    "number": 111,
+    "originalSlug": "five-phases-of-school-district-ai-adoption-ff22c58",
+    "canonicalNumber": 111,
+    "title": "Five Phases of School District AI Adoption",
+    "href": "decks/five-phases-of-school-district-ai-adoption-ff22c58.html"
+  },
+  {
+    "number": 112,
+    "originalSlug": "flow-how-to-freewrite-d8e763c",
+    "canonicalNumber": 112,
+    "title": "FLOW How to Freewrite",
+    "href": "decks/flow-how-to-freewrite-d8e763c.html"
+  },
+  {
+    "number": 113,
+    "originalSlug": "formative-assessment-f633b24",
+    "canonicalNumber": 113,
+    "title": "Formative assessment",
+    "href": "decks/formative-assessment-f633b24.html"
+  },
+  {
+    "number": 114,
+    "originalSlug": "fostering-literacy-w-stw-40bcc0e",
+    "canonicalNumber": 114,
+    "title": "Fostering Literacy w STW",
+    "href": "decks/fostering-literacy-w-stw-40bcc0e.html"
+  },
+  {
+    "number": 115,
+    "originalSlug": "free-microsoft-tools-f49aeaa",
+    "canonicalNumber": 115,
+    "title": "Free Microsoft Tools",
+    "href": "decks/free-microsoft-tools-f49aeaa.html"
+  },
+  {
+    "number": 116,
+    "originalSlug": "game-design-creative-process-31efe2b",
+    "canonicalNumber": 116,
+    "title": "Game Design Creative Process",
+    "href": "decks/game-design-creative-process-31efe2b.html"
+  },
+  {
+    "number": 117,
+    "originalSlug": "geo-caching-for-summer-fun-78efc66",
+    "canonicalNumber": 117,
+    "title": "Geo Caching For Summer Fun",
+    "href": "decks/geo-caching-for-summer-fun-78efc66.html"
+  },
+  {
+    "number": 118,
+    "originalSlug": "get-creative-with-google-drawing-ce7090d",
+    "canonicalNumber": 118,
+    "title": "Get Creative with Google Drawing",
+    "href": "decks/get-creative-with-google-drawing-ce7090d.html"
+  },
+  {
+    "number": 119,
+    "originalSlug": "get-principals-on-board-72c1b52",
+    "canonicalNumber": 119,
+    "title": "Get Principals on board",
+    "href": "decks/get-principals-on-board-72c1b52.html"
+  },
+  {
+    "number": 120,
+    "originalSlug": "get-your-google-on-e-portfolios-with-google-sites-6c6df49",
+    "canonicalNumber": 120,
+    "title": "Get Your Google On e Portfolios with Google Sites",
+    "href": "decks/get-your-google-on-e-portfolios-with-google-sites-6c6df49.html"
+  },
+  {
+    "number": 121,
+    "originalSlug": "going-digital-with-formative-assessment-tots-frisco-16-360325b",
+    "canonicalNumber": 121,
+    "title": "Going Digital with Formative Assessment - Tots Frisco 16",
+    "href": "decks/going-digital-with-formative-assessment-tots-frisco-16-360325b.html"
+  },
+  {
+    "number": 122,
+    "originalSlug": "going-digital-with-formative-assessment-tots-frisco-16-1-8ff7163",
+    "canonicalNumber": 121,
+    "title": "Going Digital with Formative Assessment - Tots Frisco 16",
+    "href": "decks/going-digital-with-formative-assessment-tots-frisco-16-360325b.html"
+  },
+  {
+    "number": 123,
+    "originalSlug": "google-slides-newsletters-33d79d6",
+    "canonicalNumber": 124,
+    "title": "Google Slides Newsletters",
+    "href": "decks/google-slides-newsletters-407fad8.html"
+  },
+  {
+    "number": 124,
+    "originalSlug": "google-slides-newsletters-407fad8",
+    "canonicalNumber": 124,
+    "title": "Google Slides Newsletters",
+    "href": "decks/google-slides-newsletters-407fad8.html"
+  },
+  {
+    "number": 125,
+    "originalSlug": "greenscreen-40549a4",
+    "canonicalNumber": 125,
+    "title": "Greenscreen",
+    "href": "decks/greenscreen-40549a4.html"
+  },
+  {
+    "number": 126,
+    "originalSlug": "greenscreen2-76e6394",
+    "canonicalNumber": 126,
+    "title": "Greenscreen2",
+    "href": "decks/greenscreen2-76e6394.html"
+  },
+  {
+    "number": 127,
+    "originalSlug": "grits-model-for-lesson-study-groups-0b4ba3d",
+    "canonicalNumber": 127,
+    "title": "GRITS Model for Lesson Study Groups",
+    "href": "decks/grits-model-for-lesson-study-groups-0b4ba3d.html"
+  },
+  {
+    "number": 128,
+    "originalSlug": "grow-framework-4352f25",
+    "canonicalNumber": 128,
+    "title": "GROW Framework",
+    "href": "decks/grow-framework-4352f25.html"
+  },
+  {
+    "number": 129,
+    "originalSlug": "guest-bloggers-d972fa8",
+    "canonicalNumber": 129,
+    "title": "Guest Bloggers",
+    "href": "decks/guest-bloggers-d972fa8.html"
+  },
+  {
+    "number": 130,
+    "originalSlug": "high-tech-high-touch-customer-service-d7efa84",
+    "canonicalNumber": 130,
+    "title": "High Tech High Touch Customer Service",
+    "href": "decks/high-tech-high-touch-customer-service-d7efa84.html"
+  },
+  {
+    "number": 131,
+    "originalSlug": "how-to-plan-for-technology-equipment-replacement-486a636",
+    "canonicalNumber": 131,
+    "title": "How to Plan for Technology Equipment Replacement",
+    "href": "decks/how-to-plan-for-technology-equipment-replacement-486a636.html"
+  },
+  {
+    "number": 132,
+    "originalSlug": "htht-customer-service-5e27866",
+    "canonicalNumber": 130,
+    "title": "High Tech High Touch Customer Service",
+    "href": "decks/high-tech-high-touch-customer-service-d7efa84.html"
+  },
+  {
+    "number": 133,
+    "originalSlug": "i-m-officially-a-teacher-now-what-7983b01",
+    "canonicalNumber": 133,
+    "title": "I m Officially a Teacher - Now What",
+    "href": "decks/i-m-officially-a-teacher-now-what-7983b01.html"
+  },
+  {
+    "number": 134,
+    "originalSlug": "i-pad-sharing-made-easy-758d33f",
+    "canonicalNumber": 134,
+    "title": "iPad Sharing Made Easy",
+    "href": "decks/i-pad-sharing-made-easy-758d33f.html"
+  },
+  {
+    "number": 135,
+    "originalSlug": "i-pad-sharing-made-easy-aee2cf2",
+    "canonicalNumber": 134,
+    "title": "iPad Sharing Made Easy",
+    "href": "decks/i-pad-sharing-made-easy-758d33f.html"
+  },
+  {
+    "number": 136,
+    "originalSlug": "i-pad-tips-tricks-55884de",
+    "canonicalNumber": 136,
+    "title": "i Pad Tips Tricks",
+    "href": "decks/i-pad-tips-tricks-55884de.html"
+  },
+  {
+    "number": 137,
+    "originalSlug": "i-pad-unit-4-lesson-1-3671a20",
+    "canonicalNumber": 137,
+    "title": "i Pad Unit 4 Lesson 1",
+    "href": "decks/i-pad-unit-4-lesson-1-3671a20.html"
+  },
+  {
+    "number": 138,
+    "originalSlug": "i-pad-unit-4-lesson-2-bc56aa3",
+    "canonicalNumber": 138,
+    "title": "i Pad Unit 4 Lesson 2",
+    "href": "decks/i-pad-unit-4-lesson-2-bc56aa3.html"
+  },
+  {
+    "number": 139,
+    "originalSlug": "i-pad-unit-4-lesson-3-7d27423",
+    "canonicalNumber": 139,
+    "title": "i Pad Unit 4 Lesson 3",
+    "href": "decks/i-pad-unit-4-lesson-3-7d27423.html"
+  },
+  {
+    "number": 140,
+    "originalSlug": "igniting-collaboration-strategies-for-engaging-learning-1ee5e67",
+    "canonicalNumber": 140,
+    "title": "Igniting Collaboration Strategies for Engaging Learning",
+    "href": "decks/igniting-collaboration-strategies-for-engaging-learning-1ee5e67.html"
+  },
+  {
+    "number": 141,
+    "originalSlug": "impact-effort-matrix-planning-whiteboard-daa96cc",
+    "canonicalNumber": 141,
+    "title": "Impact Effort Matrix Planning Whiteboard",
+    "href": "decks/impact-effort-matrix-planning-whiteboard-daa96cc.html"
+  },
+  {
+    "number": 142,
+    "originalSlug": "infographic-critical-thinking-made-simple-6ff039c",
+    "canonicalNumber": 142,
+    "title": "Infographic CRITICal Thinking Made Simple",
+    "href": "decks/infographic-critical-thinking-made-simple-6ff039c.html"
+  },
+  {
+    "number": 143,
+    "originalSlug": "infographic-formula-ebs-mguhlin-33878a2",
+    "canonicalNumber": 143,
+    "title": "Infographic Formula EBS MGuhlin",
+    "href": "decks/infographic-formula-ebs-mguhlin-33878a2.html"
+  },
+  {
+    "number": 144,
+    "originalSlug": "instructional-strategies-that-work-for-every-learner-c6d15c7",
+    "canonicalNumber": 144,
+    "title": "Instructional Strategies That Work for EVERY Learner",
+    "href": "decks/instructional-strategies-that-work-for-every-learner-c6d15c7.html"
+  },
+  {
+    "number": 145,
+    "originalSlug": "inthe-mixwith-tots-tweens-0f8f37e",
+    "canonicalNumber": 145,
+    "title": "Inthe Mixwith Tots Tweens",
+    "href": "decks/inthe-mixwith-tots-tweens-0f8f37e.html"
+  },
+  {
+    "number": 146,
+    "originalSlug": "is-it-the-end-of-power-point-a-guide-to-ai-powered-presentation-tools-48a7aa5",
+    "canonicalNumber": 146,
+    "title": "Is It the End of Power Point A Guide to AI Powered Presentation Tools",
+    "href": "decks/is-it-the-end-of-power-point-a-guide-to-ai-powered-presentation-tools-48a7aa5.html"
+  },
+  {
+    "number": 147,
+    "originalSlug": "kb-ai-local-part1-slides-0399b75",
+    "canonicalNumber": 147,
+    "title": "KB AI Local Part1 Slides",
+    "href": "decks/kb-ai-local-part1-slides-0399b75.html"
+  },
+  {
+    "number": 148,
+    "originalSlug": "kb-ai-tutor-part1-slides-b5db952",
+    "canonicalNumber": 148,
+    "title": "KB AI Tutor Part1 slides",
+    "href": "decks/kb-ai-tutor-part1-slides-b5db952.html"
+  },
+  {
+    "number": 149,
+    "originalSlug": "kb-ai-tutor-part2-classroom-ai-use-do-and-don-ts-65330ff",
+    "canonicalNumber": 149,
+    "title": "KB AI Tutor Part2 Classroom AI Use Do and Don'ts",
+    "href": "decks/kb-ai-tutor-part2-classroom-ai-use-do-and-don-ts-65330ff.html"
+  },
+  {
+    "number": 150,
+    "originalSlug": "kb-ai-tutor-part2-slides-9322582",
+    "canonicalNumber": 150,
+    "title": "KB AI Tutor Part2 slides",
+    "href": "decks/kb-ai-tutor-part2-slides-9322582.html"
+  },
+  {
+    "number": 151,
+    "originalSlug": "kb-local-ai-part2-slides-c7eaffb",
+    "canonicalNumber": 151,
+    "title": "KB Local AI Part2 Slides",
+    "href": "decks/kb-local-ai-part2-slides-c7eaffb.html"
+  },
+  {
+    "number": 152,
+    "originalSlug": "key-performance-indicators-0f27782",
+    "canonicalNumber": 152,
+    "title": "Key Performance Indicators",
+    "href": "decks/key-performance-indicators-0f27782.html"
+  },
+  {
+    "number": 153,
+    "originalSlug": "knowledge-booster-transform-teaching-with-perplexity-ai-4e5c02a",
+    "canonicalNumber": 153,
+    "title": "Knowledge Booster Transform Teaching with Perplexity AI",
+    "href": "decks/knowledge-booster-transform-teaching-with-perplexity-ai-4e5c02a.html"
+  },
+  {
+    "number": 154,
+    "originalSlug": "leadership-summit-chart-your-district-cybersecurity-efforts-48d8e2f",
+    "canonicalNumber": 154,
+    "title": "Leadership Summit Chart Your District Cybersecurity Efforts",
+    "href": "decks/leadership-summit-chart-your-district-cybersecurity-efforts-48d8e2f.html"
+  },
+  {
+    "number": 155,
+    "originalSlug": "learns-cycle-infographics-eca2c09",
+    "canonicalNumber": 155,
+    "title": "LEARNS Cycle Infographics",
+    "href": "decks/learns-cycle-infographics-eca2c09.html"
+  },
+  {
+    "number": 156,
+    "originalSlug": "local-ai-models-comparison-0621b16",
+    "canonicalNumber": 156,
+    "title": "Local AI Models Comparison",
+    "href": "decks/local-ai-models-comparison-0621b16.html"
+  },
+  {
+    "number": 157,
+    "originalSlug": "lunch-and-learn-hack-the-code-with-computational-thinking-e47194d",
+    "canonicalNumber": 157,
+    "title": "Lunch and Learn Hack the Code with Computational Thinking",
+    "href": "decks/lunch-and-learn-hack-the-code-with-computational-thinking-e47194d.html"
+  },
+  {
+    "number": 158,
+    "originalSlug": "lunch-and-learn-title-generic-slides-51a0a60",
+    "canonicalNumber": 158,
+    "title": "Lunch and Learn Title Generic Slides",
+    "href": "decks/lunch-and-learn-title-generic-slides-51a0a60.html"
+  },
+  {
+    "number": 159,
+    "originalSlug": "lunch-and-learn-title-slide-d709800",
+    "canonicalNumber": 125,
+    "title": "Greenscreen",
+    "href": "decks/greenscreen-40549a4.html"
+  },
+  {
+    "number": 160,
+    "originalSlug": "lunch-and-learn-unlocking-the-mind-830b840",
+    "canonicalNumber": 160,
+    "title": "Lunch and Learn Unlocking the Mind",
+    "href": "decks/lunch-and-learn-unlocking-the-mind-830b840.html"
+  },
+  {
+    "number": 161,
+    "originalSlug": "major-challenges-and-solutions-in-texas-land-title-industry-2024-c219c71",
+    "canonicalNumber": 161,
+    "title": "Major Challenges and Solutions in Texas Land Title Industry 2024",
+    "href": "decks/major-challenges-and-solutions-in-texas-land-title-industry-2024-c219c71.html"
+  },
+  {
+    "number": 162,
+    "originalSlug": "mastering-ed-tech-the-key-elements-5048265",
+    "canonicalNumber": 162,
+    "title": "Mastering Ed Tech The Key Elements",
+    "href": "decks/mastering-ed-tech-the-key-elements-5048265.html"
+  },
+  {
+    "number": 163,
+    "originalSlug": "minecraft-education-edition-de63a0b",
+    "canonicalNumber": 163,
+    "title": "Minecraft Education Edition",
+    "href": "decks/minecraft-education-edition-de63a0b.html"
+  },
+  {
+    "number": 164,
+    "originalSlug": "minecraft-in-education-8455a91",
+    "canonicalNumber": 164,
+    "title": "Minecraft in Education",
+    "href": "decks/minecraft-in-education-8455a91.html"
+  },
+  {
+    "number": 165,
+    "originalSlug": "minetest-design-sheet-c9d5319",
+    "canonicalNumber": 165,
+    "title": "Minetest Design Sheet",
+    "href": "decks/minetest-design-sheet-c9d5319.html"
+  },
+  {
+    "number": 166,
+    "originalSlug": "mix-model-2f5f0bd",
+    "canonicalNumber": 166,
+    "title": "MIX Model",
+    "href": "decks/mix-model-2f5f0bd.html"
+  },
+  {
+    "number": 167,
+    "originalSlug": "mod-5-interactive-ai-d5eb485",
+    "canonicalNumber": 167,
+    "title": "Mod 5 - Interactive AI",
+    "href": "decks/mod-5-interactive-ai-d5eb485.html"
+  },
+  {
+    "number": 168,
+    "originalSlug": "mod-6-2-b-overview-of-eiir-coaching-cycle-8eac705",
+    "canonicalNumber": 168,
+    "title": "Mod 6.2.B Overview of EIIR Coaching Cycle",
+    "href": "decks/mod-6-2-b-overview-of-eiir-coaching-cycle-8eac705.html"
+  },
+  {
+    "number": 169,
+    "originalSlug": "nspa-summit-25-crafting-better-ai-prompts-unlocking-efficiency-for-scholarship-workflows-db78d08",
+    "canonicalNumber": 169,
+    "title": "NSPA Summit 25 Crafting Better AI Prompts Unlocking Efficiency for Scholarship Workflows",
+    "href": "decks/nspa-summit-25-crafting-better-ai-prompts-unlocking-efficiency-for-scholarship-workflows-db78d08.html"
+  },
+  {
+    "number": 170,
+    "originalSlug": "nspa1-ethics-of-ai-use-320cb74",
+    "canonicalNumber": 170,
+    "title": "NSPA1 Ethics of AI Use",
+    "href": "decks/nspa1-ethics-of-ai-use-320cb74.html"
+  },
+  {
+    "number": 171,
+    "originalSlug": "nspa2-creating-with-gen-ai-52cfd3f",
+    "canonicalNumber": 30,
+    "title": "AI Prompting Guide",
+    "href": "decks/ai-prompting-guide-42aae39.html"
+  },
+  {
+    "number": 172,
+    "originalSlug": "one-note4collaboration-a86fe0e",
+    "canonicalNumber": 173,
+    "title": "OneNote for Collaboration",
+    "href": "decks/one-note4collaboration-9c80b14.html"
+  },
+  {
+    "number": 173,
+    "originalSlug": "one-note4collaboration-9c80b14",
+    "canonicalNumber": 173,
+    "title": "OneNote for Collaboration",
+    "href": "decks/one-note4collaboration-9c80b14.html"
+  },
+  {
+    "number": 174,
+    "originalSlug": "online-courses-and-certifications-a-comprehensive-overview-acb7e90",
+    "canonicalNumber": 174,
+    "title": "Online Courses and Certifications A Comprehensive Overview",
+    "href": "decks/online-courses-and-certifications-a-comprehensive-overview-acb7e90.html"
+  },
+  {
+    "number": 175,
+    "originalSlug": "part1-your-new-research-assistant-perplexity-ae70650",
+    "canonicalNumber": 175,
+    "title": "Part1 Your New Research Assistant Perplexity",
+    "href": "decks/part1-your-new-research-assistant-perplexity-ae70650.html"
+  },
+  {
+    "number": 176,
+    "originalSlug": "paul-elder-critical-thinking-framework-for-ai-prompt-development-3558229",
+    "canonicalNumber": 176,
+    "title": "Paul-Elder Critical Thinking Framework for AI Prompt Development",
+    "href": "decks/paul-elder-critical-thinking-framework-for-ai-prompt-development-3558229.html"
+  },
+  {
+    "number": 177,
+    "originalSlug": "pearsall-isd-unleash-your-creativity-a07a25e",
+    "canonicalNumber": 177,
+    "title": "Pearsall ISD Unleash Your Creativity",
+    "href": "decks/pearsall-isd-unleash-your-creativity-a07a25e.html"
+  },
+  {
+    "number": 178,
+    "originalSlug": "perplexity-module-2-3b5f4c1",
+    "canonicalNumber": 178,
+    "title": "Perplexity Module 2",
+    "href": "decks/perplexity-module-2-3b5f4c1.html"
+  },
+  {
+    "number": 179,
+    "originalSlug": "pkb-parent-ai-part1-slides-f971964",
+    "canonicalNumber": 179,
+    "title": "PKB Parent AI Part1 Slides",
+    "href": "decks/pkb-parent-ai-part1-slides-f971964.html"
+  },
+  {
+    "number": 180,
+    "originalSlug": "pkb-parent-ai-part2-slides-af43c6b",
+    "canonicalNumber": 180,
+    "title": "PKB Parent AI Part2 Slides",
+    "href": "decks/pkb-parent-ai-part2-slides-af43c6b.html"
+  },
+  {
+    "number": 181,
+    "originalSlug": "pkb-parent-ai-part3-slides-45986f0",
+    "canonicalNumber": 181,
+    "title": "PKB Parent AI Part3 Slides",
+    "href": "decks/pkb-parent-ai-part3-slides-45986f0.html"
+  },
+  {
+    "number": 182,
+    "originalSlug": "polya-process-adapted-6ef1614",
+    "canonicalNumber": 182,
+    "title": "Polya Process - Adapted",
+    "href": "decks/polya-process-adapted-6ef1614.html"
+  },
+  {
+    "number": 183,
+    "originalSlug": "predicting-f34cfb0",
+    "canonicalNumber": 183,
+    "title": "Predicting",
+    "href": "decks/predicting-f34cfb0.html"
+  },
+  {
+    "number": 184,
+    "originalSlug": "professional-development-schools-will-pay-for-1e08c6b",
+    "canonicalNumber": 184,
+    "title": "Professional Development Schools Will Pay For",
+    "href": "decks/professional-development-schools-will-pay-for-1e08c6b.html"
+  },
+  {
+    "number": 185,
+    "originalSlug": "project-management-02346bf",
+    "canonicalNumber": 185,
+    "title": "Project Management",
+    "href": "decks/project-management-02346bf.html"
+  },
+  {
+    "number": 186,
+    "originalSlug": "project-mgmt-for-ctos-4b80795",
+    "canonicalNumber": 186,
+    "title": "Project Mgmt for CTOs",
+    "href": "decks/project-mgmt-for-ctos-4b80795.html"
+  },
+  {
+    "number": 187,
+    "originalSlug": "prompt-engineering-321ca1f",
+    "canonicalNumber": 187,
+    "title": "Prompt Engineering",
+    "href": "decks/prompt-engineering-321ca1f.html"
+  },
+  {
+    "number": 188,
+    "originalSlug": "prompt-engineering-mastering-ai-communication-d686bbe",
+    "canonicalNumber": 188,
+    "title": "Prompt Engineering Mastering AI Communication",
+    "href": "decks/prompt-engineering-mastering-ai-communication-d686bbe.html"
+  },
+  {
+    "number": 189,
+    "originalSlug": "protect-rubric-f7d0b50",
+    "canonicalNumber": 189,
+    "title": "PROTECT Rubric",
+    "href": "decks/protect-rubric-f7d0b50.html"
+  },
+  {
+    "number": 190,
+    "originalSlug": "publishing-students-work-online-7a00b11",
+    "canonicalNumber": 190,
+    "title": "Publishing Students Work Online",
+    "href": "decks/publishing-students-work-online-7a00b11.html"
+  },
+  {
+    "number": 191,
+    "originalSlug": "reciprocal-teaching-7724874",
+    "canonicalNumber": 191,
+    "title": "Reciprocal Teaching",
+    "href": "decks/reciprocal-teaching-7724874.html"
+  },
+  {
+    "number": 192,
+    "originalSlug": "reciprocal-teachingq-e0afdc7",
+    "canonicalNumber": 192,
+    "title": "Reciprocal Teachingq",
+    "href": "decks/reciprocal-teachingq-e0afdc7.html"
+  },
+  {
+    "number": 193,
+    "originalSlug": "reshaping-storytelling-with-storynest-ai-cf899cd",
+    "canonicalNumber": 193,
+    "title": "Reshaping Storytelling with Storynest.ai",
+    "href": "decks/reshaping-storytelling-with-storynest-ai-cf899cd.html"
+  },
+  {
+    "number": 194,
+    "originalSlug": "reto-prompt-engineering-tips-4185440",
+    "canonicalNumber": 194,
+    "title": "RETO Prompt Engineering Tips",
+    "href": "decks/reto-prompt-engineering-tips-4185440.html"
+  },
+  {
+    "number": 195,
+    "originalSlug": "roadmap-to-success-917d885",
+    "canonicalNumber": 195,
+    "title": "Roadmap to Success",
+    "href": "decks/roadmap-to-success-917d885.html"
+  },
+  {
+    "number": 196,
+    "originalSlug": "screencasting-toolsto-rescue-b71432e",
+    "canonicalNumber": 196,
+    "title": "Screencasting Toolsto Rescue",
+    "href": "decks/screencasting-toolsto-rescue-b71432e.html"
+  },
+  {
+    "number": 197,
+    "originalSlug": "security-browser-extensions-and-websites-you-may-not-know-about-ed8dc01",
+    "canonicalNumber": 197,
+    "title": "Security Browser Extensions and Websites You May Not Know About",
+    "href": "decks/security-browser-extensions-and-websites-you-may-not-know-about-ed8dc01.html"
+  },
+  {
+    "number": 198,
+    "originalSlug": "security-management-aef711b",
+    "canonicalNumber": 198,
+    "title": "Security Management",
+    "href": "decks/security-management-aef711b.html"
+  },
+  {
+    "number": 199,
+    "originalSlug": "session-materials-handout-b1240bf",
+    "canonicalNumber": 199,
+    "title": "Session Materials Handout",
+    "href": "decks/session-materials-handout-b1240bf.html"
+  },
+  {
+    "number": 200,
+    "originalSlug": "seven-step-playbook-for-bold-ai-strategy-8ed12db",
+    "canonicalNumber": 200,
+    "title": "Seven Step Playbook for Bold AI Strategy",
+    "href": "decks/seven-step-playbook-for-bold-ai-strategy-8ed12db.html"
+  },
+  {
+    "number": 201,
+    "originalSlug": "shine-evaluating-ai-tools-for-classroom-45dbbd9",
+    "canonicalNumber": 201,
+    "title": "SHINE Evaluating AI Tools for Classroom",
+    "href": "decks/shine-evaluating-ai-tools-for-classroom-45dbbd9.html"
+  },
+  {
+    "number": 202,
+    "originalSlug": "sift-your-way-to-digital-wisdom-0d63603",
+    "canonicalNumber": 202,
+    "title": "SIFT Your Way to Digital Wisdom",
+    "href": "decks/sift-your-way-to-digital-wisdom-0d63603.html"
+  },
+  {
+    "number": 203,
+    "originalSlug": "sketch-up-pro-32baf75",
+    "canonicalNumber": 203,
+    "title": "Sketch Up Pro",
+    "href": "decks/sketch-up-pro-32baf75.html"
+  },
+  {
+    "number": 204,
+    "originalSlug": "solution-presentation-2d79e7b",
+    "canonicalNumber": 204,
+    "title": "Solution Presentation",
+    "href": "decks/solution-presentation-2d79e7b.html"
+  },
+  {
+    "number": 205,
+    "originalSlug": "stages-of-the-ai-in-education-journey-dc3c394",
+    "canonicalNumber": 205,
+    "title": "Stages of the AI in Education Journey",
+    "href": "decks/stages-of-the-ai-in-education-journey-dc3c394.html"
+  },
+  {
+    "number": 206,
+    "originalSlug": "standards-for-educators-school-leaders-instructional-coaches-and-students-4efe4a6",
+    "canonicalNumber": 206,
+    "title": "STANDARDS FOR EDUCATORS, SCHOOL LEADERS, INSTRUCTIONAL COACHES, AND STUDENTS",
+    "href": "decks/standards-for-educators-school-leaders-instructional-coaches-and-students-4efe4a6.html"
+  },
+  {
+    "number": 207,
+    "originalSlug": "star-trek-tablets-in-the-ell-classroom-2727b3f",
+    "canonicalNumber": 207,
+    "title": "Star Trek- Tablets in the ELL Classroom",
+    "href": "decks/star-trek-tablets-in-the-ell-classroom-2727b3f.html"
+  },
+  {
+    "number": 208,
+    "originalSlug": "story-bins-english-and-spanish-62444a4",
+    "canonicalNumber": 209,
+    "title": "Story Bins (English and Spanish)",
+    "href": "decks/story-bins-english-and-spanish-presentation-9c28bc6.html"
+  },
+  {
+    "number": 209,
+    "originalSlug": "story-bins-english-and-spanish-presentation-9c28bc6",
+    "canonicalNumber": 209,
+    "title": "Story Bins (English and Spanish)",
+    "href": "decks/story-bins-english-and-spanish-presentation-9c28bc6.html"
+  },
+  {
+    "number": 210,
+    "originalSlug": "story-logbook-83ea1d8",
+    "canonicalNumber": 210,
+    "title": "Story Logbook",
+    "href": "decks/story-logbook-83ea1d8.html"
+  },
+  {
+    "number": 211,
+    "originalSlug": "summarizing-data-with-graphs-a-fun-journey-8c450d2",
+    "canonicalNumber": 211,
+    "title": "Summarizing Data with Graphs A Fun Journey",
+    "href": "decks/summarizing-data-with-graphs-a-fun-journey-8c450d2.html"
+  },
+  {
+    "number": 212,
+    "originalSlug": "tcdlai-prompt-design-guide-9090b17",
+    "canonicalNumber": 212,
+    "title": "TCDLAi Prompt Design Guide",
+    "href": "decks/tcdlai-prompt-design-guide-9090b17.html"
+  },
+  {
+    "number": 213,
+    "originalSlug": "teach-forward-session-1-building-relationships-97abcca",
+    "canonicalNumber": 213,
+    "title": "Teach Forward Session 1 - Building Relationships",
+    "href": "decks/teach-forward-session-1-building-relationships-97abcca.html"
+  },
+  {
+    "number": 214,
+    "originalSlug": "teaching-w-cer-and-ai-c88cf65",
+    "canonicalNumber": 214,
+    "title": "Teaching w CER and AI",
+    "href": "decks/teaching-w-cer-and-ai-c88cf65.html"
+  },
+  {
+    "number": 215,
+    "originalSlug": "tech-apps-teks-and-you-mg-4636298",
+    "canonicalNumber": 215,
+    "title": "Tech Apps TEKS and You-mg",
+    "href": "decks/tech-apps-teks-and-you-mg-4636298.html"
+  },
+  {
+    "number": 216,
+    "originalSlug": "tech-tips-rocklin-high-274d180",
+    "canonicalNumber": 216,
+    "title": "Tech Tips - Rocklin High",
+    "href": "decks/tech-tips-rocklin-high-274d180.html"
+  },
+  {
+    "number": 217,
+    "originalSlug": "template-instructional-coach-certificate-portfolio-for-your-name-03111be",
+    "canonicalNumber": 217,
+    "title": "TEMPLATE - Instructional Coach Certificate Portfolio for YOUR NAME",
+    "href": "decks/template-instructional-coach-certificate-portfolio-for-your-name-03111be.html"
+  },
+  {
+    "number": 218,
+    "originalSlug": "the-cares-way-for-ai-c802a3c",
+    "canonicalNumber": 218,
+    "title": "The CARES Way for AI",
+    "href": "decks/the-cares-way-for-ai-c802a3c.html"
+  },
+  {
+    "number": 219,
+    "originalSlug": "the-prism-framework-61866ea",
+    "canonicalNumber": 219,
+    "title": "The PRISM Framework",
+    "href": "decks/the-prism-framework-61866ea.html"
+  },
+  {
+    "number": 220,
+    "originalSlug": "the-prism-framework-b62d60a",
+    "canonicalNumber": 219,
+    "title": "The PRISM Framework",
+    "href": "decks/the-prism-framework-61866ea.html"
+  },
+  {
+    "number": 221,
+    "originalSlug": "the-specific-question-framework-e53f0ea",
+    "canonicalNumber": 221,
+    "title": "The Specific Question Framework",
+    "href": "decks/the-specific-question-framework-e53f0ea.html"
+  },
+  {
+    "number": 222,
+    "originalSlug": "title-goes-here-in-this-space-5e812c4",
+    "canonicalNumber": 222,
+    "title": "Title Goes Here in this Space",
+    "href": "decks/title-goes-here-in-this-space-5e812c4.html"
+  },
+  {
+    "number": 223,
+    "originalSlug": "title-slide-4fb1983",
+    "canonicalNumber": 223,
+    "title": "Title Slide",
+    "href": "decks/title-slide-4fb1983.html"
+  },
+  {
+    "number": 224,
+    "originalSlug": "tlta-ai-apps-and-cape-prompt-engineering-8-5-x-11-in-2799adb",
+    "canonicalNumber": 224,
+    "title": "TLTA AI Apps and CAPE Prompt Engineering (8.5 x 11 in)",
+    "href": "decks/tlta-ai-apps-and-cape-prompt-engineering-8-5-x-11-in-2799adb.html"
+  },
+  {
+    "number": 225,
+    "originalSlug": "tlta-cape-prompt-engineering-c2ed883",
+    "canonicalNumber": 225,
+    "title": "TLTA CAPE Prompt Engineering",
+    "href": "decks/tlta-cape-prompt-engineering-c2ed883.html"
+  },
+  {
+    "number": 226,
+    "originalSlug": "tsae-ai-round-table-14deb09",
+    "canonicalNumber": 226,
+    "title": "TSAE - AI Round Table",
+    "href": "decks/tsae-ai-round-table-14deb09.html"
+  },
+  {
+    "number": 227,
+    "originalSlug": "tspra-preso-data-analytics-mapping-the-plan-769543f",
+    "canonicalNumber": 227,
+    "title": "TSPRA - Preso Data, Analytics, Mapping the Plan",
+    "href": "decks/tspra-preso-data-analytics-mapping-the-plan-769543f.html"
+  },
+  {
+    "number": 228,
+    "originalSlug": "tspra-intro-to-ai-84e638e",
+    "canonicalNumber": 26,
+    "title": "AI Intro",
+    "href": "decks/ai-intro-0579098.html"
+  },
+  {
+    "number": 229,
+    "originalSlug": "tspra-preso-ai-powered-an-intro-to-ai-12cf8ef",
+    "canonicalNumber": 229,
+    "title": "TSPRA Preso AI-Powered An Intro to AI",
+    "href": "decks/tspra-preso-ai-powered-an-intro-to-ai-12cf8ef.html"
+  },
+  {
+    "number": 230,
+    "originalSlug": "under-chats-make-creating-a-58364ae",
+    "canonicalNumber": 230,
+    "title": "Under Chats, make creating a",
+    "href": "decks/under-chats-make-creating-a-58364ae.html"
+  },
+  {
+    "number": 231,
+    "originalSlug": "unit-1-lesson-1-33b59bb",
+    "canonicalNumber": 231,
+    "title": "Unit 1 Lesson 1",
+    "href": "decks/unit-1-lesson-1-33b59bb.html"
+  },
+  {
+    "number": 232,
+    "originalSlug": "video-based-active-learning2-7ea5fd4",
+    "canonicalNumber": 232,
+    "title": "Video Based Active Learning2",
+    "href": "decks/video-based-active-learning2-7ea5fd4.html"
+  },
+  {
+    "number": 233,
+    "originalSlug": "video3-bringing-perplexity-into-your-classroom-91a198a",
+    "canonicalNumber": 233,
+    "title": "Video3 Bringing Perplexity into Your Classroom",
+    "href": "decks/video3-bringing-perplexity-into-your-classroom-91a198a.html"
+  },
+  {
+    "number": 234,
+    "originalSlug": "visual-literacy-e179511",
+    "canonicalNumber": 234,
+    "title": "Visual Literacy",
+    "href": "decks/visual-literacy-e179511.html"
+  },
+  {
+    "number": 235,
+    "originalSlug": "word-press-feature-images-3cc42d9",
+    "canonicalNumber": 235,
+    "title": "Word Press Feature Images",
+    "href": "decks/word-press-feature-images-3cc42d9.html"
+  },
+  {
+    "number": 236,
+    "originalSlug": "workbook-for-prompt-engineering-eee4ab7",
+    "canonicalNumber": 237,
+    "title": "Workbook for Prompt Engineering",
+    "href": "decks/workbook-for-prompt-engineering-a28c8d1.html"
+  },
+  {
+    "number": 237,
+    "originalSlug": "workbook-for-prompt-engineering-a28c8d1",
+    "canonicalNumber": 237,
+    "title": "Workbook for Prompt Engineering",
+    "href": "decks/workbook-for-prompt-engineering-a28c8d1.html"
+  },
+  {
+    "number": 238,
+    "originalSlug": "write-model-for-multi-draft-writing-c8c8ecc",
+    "canonicalNumber": 238,
+    "title": "WRITE Model for Multi-Draft Writing",
+    "href": "decks/write-model-for-multi-draft-writing-c8c8ecc.html"
+  }
+]

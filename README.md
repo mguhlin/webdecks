@@ -12,6 +12,10 @@ Open a deck in your browser. Use the arrow keys to navigate, **S** for speaker n
 
 The exit control on presentation slides returns to the presentation library. Source graphics can be opened at full size. Embedded video examples use explicit player controls and include captions when speech is present.
 
+Each presentation has a permanent reference number, shown on its library card, cover, and slide footers. Search for a number such as `2` or `#002` to find it. Use these numbers when requesting edits or removal. Numbers are never reassigned or renumbered; gaps are intentional. When versions are combined, their original numbers and URLs lead to the combined presentation. [The reference register](presentations/references.json) records those mappings. Assign new presentations the next unused number above the register’s highest number.
+
+The converted collection uses the PATHS navy, silver, and cyan palette, the supplied Nepantla Innovation logo, illustrated infographics, and editable diagrams. Original usable graphics and videos remain included. Distinct content from duplicate versions is combined, with relevant notes on each slide.
+
 ## Creating a deck
 
 Read [the full specification](webdeck_spec_v5.md). Start with [the template](decks/template-deck.html), link the two files in `assets/deck-framework.*`, and customize the deck's own palette, fonts, content, and notes. Keep the fixed 1280 × 720 canvas, include a footer and notes for each slide, and verify desktop, phone, presenter, and print layouts.

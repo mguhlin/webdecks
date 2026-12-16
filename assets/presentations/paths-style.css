@@ -1,0 +1,43 @@
+/* PATHS visual language, shared by the converted presentation collection. */
+.slide.cover{background:radial-gradient(ellipse at 12% 10%,#003169 0%,#001832 45%,#020b19 100%)}
+.cover-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:42px}
+.slide.cover .slide-body{padding:63px 70px}
+.cover h1{font-size:47px;color:#f4f7fc;line-height:1.08;letter-spacing:-.02em}
+.cover-eyebrow{color:#d0e5f4;font-size:12px;letter-spacing:.15em;text-transform:uppercase;line-height:1.6;margin-bottom:24px}
+.cover-number{display:inline-block;margin-right:8px;color:#68d6fa;font-weight:700;letter-spacing:.05em}
+.cover-brand{min-width:0;display:flex;flex-direction:column;align-items:center;gap:20px}
+.cover-brand>img{width:100%;height:auto;max-height:350px;object-fit:contain;border:1px solid #7692af66;border-radius:3px}
+.cover-topics{display:flex;gap:10px;width:100%;flex-wrap:wrap}
+.cover-topics span{padding:8px 12px;border-left:2px solid #50c9f1;color:#d0e5f4;font-size:17px;line-height:1.25;flex:1;min-width:0}
+.slide-footer{background:#002454}.deck-reference{color:#89dcfa;margin-right:9px;font-weight:700;font-variant-numeric:tabular-nums}
+.topic-diagram{align-self:stretch;min-height:370px;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:24px;border:1px solid #b6d4e9;border-radius:20px;background:radial-gradient(ellipse at 15% 0,#124570,#052143 65%,#02152c);box-shadow:inset 0 1px #e2f5ff40;color:#eef7ff;position:relative}
+.diagram-eyebrow{font-size:14px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#83d7f4;line-height:1.4}
+.diagram-scene{display:flex;justify-content:center;min-height:0;flex:1}
+.diagram-scene .infographic-art{width:100%;height:auto;max-height:185px;object-fit:contain;align-self:center;border-radius:10px}
+.concept-scene{width:100%;height:auto;max-height:155px;flex-shrink:0;overflow:visible}
+.concept-scene .cyan{stroke:#57d5f8;fill:#0d5074}
+.diagram-nodes{display:grid;gap:10px;position:relative}
+.diagram-node{position:relative;display:flex;align-items:center;gap:14px;padding:10px 13px;background:linear-gradient(120deg,#ffffff13,#ffffff08);border:1px solid #b8e1f333;border-radius:12px;min-width:0}
+.diagram-node .concept-scene{width:80px;height:50px;flex-shrink:0;max-height:none}
+.diagram-node p{font-size:19px;line-height:1.25;margin:0;overflow-wrap:anywhere;color:#f0f8ff}
+.diagram-flow .diagram-node+.diagram-node::before{content:'↓';position:absolute;left:45px;top:-17px;color:#83e2ff;font-size:18px;z-index:2;line-height:20px}
+.diagram-compare.nodes-2 .diagram-nodes{grid-template-columns:1fr 1fr}
+.diagram-compare.nodes-2 .diagram-node{flex-direction:column;align-items:flex-start;min-height:130px}
+.diagram-compare.nodes-2 .diagram-node .concept-scene{width:100%;height:70px}
+.nodes-1 .diagram-scene .concept-scene{max-height:225px}
+.nodes-1 .diagram-node .concept-scene{display:none}
+.nodes-1 .diagram-node{border-left:3px solid #69d6f4;padding:18px}
+.overview-map{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.overview-node{position:relative;min-width:0;display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;align-items:center;padding:24px;background:radial-gradient(ellipse at 0 0,#164a73,#041d3c);border:1px solid #c0d4e8;border-radius:18px;color:#e5f4ff}
+.overview-node .concept-scene{max-height:140px}
+.overview-node h3{font:25px/1.22 var(--font-display);margin:15px 0 0;color:#e5f4ff;overflow-wrap:anywhere}
+.overview-step{position:absolute;top:14px;right:18px;font:600 15px var(--font-body);letter-spacing:.08em;color:#69d6f4}
+.office-infographic img{max-height:450px;border-radius:16px}
+.deck.reflow .cover-brand{gap:16px}.deck.reflow .cover-brand>img{max-height:none}.deck.reflow .cover-topics span{font-size:1.05rem;min-width:120px}
+.deck.reflow .topic-diagram{min-height:0;padding:22px;gap:14px}.deck.reflow .diagram-scene .concept-scene{max-height:190px}
+.deck.reflow .diagram-node p{font-size:1.13rem;line-height:1.4}.deck.reflow .diagram-node .concept-scene{width:65px;height:50px}
+.deck.reflow .diagram-compare.nodes-2 .diagram-nodes{grid-template-columns:1fr}.deck.reflow .diagram-compare.nodes-2 .diagram-node{flex-direction:row;align-items:center;min-height:0}
+.deck.reflow .overview-map{grid-template-columns:1fr;gap:20px}.deck.reflow .overview-node{grid-template-columns:90px minmax(0,1fr);padding:26px 18px;gap:18px;min-height:150px}
+.deck.reflow .overview-node h3{font-size:1.3rem}.deck.reflow .overview-node .concept-scene{width:90px;height:90px}.deck.reflow .overview-step{font-size:.85rem;top:10px}
+.presenter-mode .diagram-node p,.presenter-mode .overview-node h3{color:#f0f8ff}
+@media print{.topic-diagram,.overview-node{print-color-adjust:exact;box-shadow:none}.cover-brand>img{max-height:350px}}
