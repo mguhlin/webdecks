@@ -1,0 +1,25 @@
+/* Teaching diagrams use complete concepts and keep related evidence together. */
+.teaching-framework{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;flex:1;min-height:0}
+.teaching-framework[data-count="1"]{grid-template-columns:1fr}.teaching-framework[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}.teaching-framework[data-count="4"]{grid-template-columns:repeat(4,minmax(0,1fr))}.teaching-framework[data-count="5"]{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.teaching-card{min-width:0;min-height:0;display:flex;flex-direction:column;padding:24px 22px;border:1px solid #b2cce0;border-top:4px solid #49c5ed;border-radius:16px;background:linear-gradient(145deg,#0c355c,#041d3c);position:relative;justify-content:center;color:#f0f8ff}
+.teaching-index{position:absolute;top:14px;right:16px;color:#7ddcf7;font-size:13px;letter-spacing:.1em;font-weight:700}
+.teaching-picture{display:flex;justify-content:center;align-items:center;margin:5px 0 22px;min-height:0;flex-shrink:0}
+.teaching-picture .concept-scene{width:100%;height:100px;max-height:100px}.teaching-picture img{width:100%;height:auto;max-height:125px;object-fit:contain;border-radius:8px}
+.teaching-card h3{font:26px/1.15 var(--font-display);color:#8cddfa;margin:0 0 16px;overflow-wrap:anywhere}
+.teaching-card p{font:21px/1.38 var(--font-body);color:#f0f8ff;margin:0;overflow-wrap:anywhere}
+.teaching-framework[data-count="4"] .teaching-card{padding:25px 17px}.teaching-framework[data-count="4"] .teaching-card h3{font-size:24px}.teaching-framework[data-count="4"] .teaching-card p{font-size:20px}
+.teaching-framework[data-count="5"] .teaching-card{padding:25px 14px}.teaching-framework[data-count="5"] .teaching-card h3{font-size:23px}.teaching-framework[data-count="5"] .teaching-card p{font-size:19px}.teaching-framework[data-count="5"] .teaching-picture .concept-scene{height:80px}
+.reference-summary{font-size:21px;line-height:1.35;margin:-4px 0 14px;color:var(--text);flex-shrink:0}
+.complete-reference{display:flex;flex-direction:column;justify-content:center;align-items:center;flex:1;min-height:0;margin:0}
+.complete-reference a{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-height:0;width:100%}
+.complete-reference img{max-width:100%;width:100%;height:100%;min-height:0;object-fit:contain;border:1px solid #d4e1ed;border-radius:10px}
+.complete-reference figcaption{font-size:13px;line-height:1.3;color:var(--slate);margin-top:7px;flex-shrink:0}
+.reference-extras{display:flex;gap:18px;margin-top:10px;flex-shrink:0}.reference-extras a{font-size:18px;color:var(--navy-md)}
+.deck.reflow .teaching-framework,.deck.reflow .teaching-framework[data-count]{display:grid;grid-template-columns:1fr;gap:22px}
+.deck.reflow .teaching-card,.deck.reflow .teaching-framework[data-count] .teaching-card{padding:30px 22px;min-height:0}
+.deck.reflow .teaching-card h3,.deck.reflow .teaching-framework[data-count] .teaching-card h3{font-size:1.5rem}
+.deck.reflow .teaching-card p,.deck.reflow .teaching-framework[data-count] .teaching-card p{font-size:1.13rem;line-height:1.5}
+.deck.reflow .teaching-picture .concept-scene{height:115px;max-height:115px}.deck.reflow .teaching-picture img{max-height:150px}
+.deck.reflow .complete-reference,.deck.reflow .complete-reference a{display:block}.deck.reflow .complete-reference img{display:block;max-height:none;height:auto;width:100%}.deck.reflow .reference-summary{font-size:1.13rem}
+.presenter-mode .teaching-card p{color:#f0f8ff}.presenter-mode .teaching-card h3{color:#8cddfa}
+@media print{.teaching-card{print-color-adjust:exact}.complete-reference img{max-height:435px}}

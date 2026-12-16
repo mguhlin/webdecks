@@ -41,3 +41,40 @@
 .deck.reflow .overview-node h3{font-size:1.3rem}.deck.reflow .overview-node .concept-scene{width:90px;height:90px}.deck.reflow .overview-step{font-size:.85rem;top:10px}
 .presenter-mode .diagram-node p,.presenter-mode .overview-node h3{color:#f0f8ff}
 @media print{.topic-diagram,.overview-node{print-color-adjust:exact;box-shadow:none}.cover-brand>img{max-height:350px}}
+/* Each cover leads with its own subject. Branding is a small signature. */
+.cover-artwork{min-width:0;width:100%;display:flex;flex-direction:column;gap:16px;align-self:center}
+.cover-visual{border:1px solid #95cce654;border-radius:18px;overflow:hidden;background:#061b35;box-shadow:0 12px 35px #0003}
+.cover-picture{margin:0;min-width:0}.cover-picture a{display:flex;justify-content:center;align-items:center;min-height:0}
+.cover-picture img{width:100%;height:305px;object-fit:contain;display:block}
+.cover-keypoints{display:grid;gap:12px;padding:18px 22px;background:#0a2847}
+.cover-keypoints p{display:flex;align-items:center;gap:12px;font:19px/1.25 var(--font-body);margin:0;color:#e7f4ff;overflow-wrap:anywhere}
+.cover-dot{width:6px;height:6px;border-radius:50%;background:#6bddfa;flex-shrink:0}
+.portrait-visual{display:grid;grid-template-columns:1.25fr 1fr;align-items:stretch}
+.portrait-visual .cover-picture img{height:360px;object-fit:contain}
+.portrait-visual .cover-keypoints{padding:20px 16px;align-content:center;gap:28px}
+.portrait-visual .cover-keypoints p{font-size:20px;display:block;border-top:1px solid #6acdeb66;padding-top:12px}
+.portrait-visual .cover-dot{display:none}
+.cover-signature{display:flex;align-items:center;gap:15px;border-top:1px solid #9dc6df55;padding-top:10px;min-height:60px}
+.cover-signature img{width:72px;height:54px;object-fit:contain;border:1px solid #496b85}
+.cover-signature span{font:italic 17px/1.35 var(--font-display);color:#bdd6e9}
+.cover-map{padding:24px;background:radial-gradient(ellipse at 20% 0,#174f7a,#05213e 70%);border:1px solid #95cce66b;border-radius:18px;min-width:0}
+.cover-map-heading{font:26px/1.2 var(--font-display);color:#7eddfb;margin-bottom:20px;overflow-wrap:anywhere}
+.cover-map-nodes{display:grid;gap:12px;position:relative}
+.cover-map-node{display:grid;grid-template-columns:65px minmax(0,1fr);align-items:center;gap:14px;position:relative;background:#ffffff0d;border:1px solid #bed9eb3b;padding:12px;border-radius:10px;min-width:0}
+.cover-map-node .concept-scene{width:65px;height:42px}.cover-map-node p{font:20px/1.25 var(--font-body);color:#edf8ff;margin:0;overflow-wrap:anywhere}
+.cover-map-stack .cover-map-node{border-left:4px solid #69cdeb;border-radius:3px}
+.cover-map-route .cover-map-node+.cover-map-node::before{content:'↓';position:absolute;left:37px;top:-17px;color:#87e1fb;font-size:18px;z-index:1}
+.cover-map-cycle .cover-map-nodes,.cover-map-matrix .cover-map-nodes{grid-template-columns:1fr 1fr}
+.cover-map-cycle .cover-map-node,.cover-map-matrix .cover-map-node{grid-template-columns:1fr;gap:6px;min-height:120px}
+.cover-map-cycle .cover-map-node:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:65px minmax(0,1fr);min-height:66px}
+.cover-map-scale .cover-map-node{border-radius:30px;padding-block:9px}
+.cover-map-network .cover-map-node:nth-child(even){margin-left:30px;border-left:3px solid #73d3f3}
+.deck.reflow .cover-picture img{height:auto;max-height:360px}.deck.reflow .portrait-visual{grid-template-columns:1fr}
+.deck.reflow .portrait-visual .cover-picture img{height:auto;max-height:380px}.deck.reflow .cover-keypoints p,.deck.reflow .portrait-visual .cover-keypoints p{font-size:1.13rem}
+.deck.reflow .cover-keypoints{padding:18px;gap:15px}.deck.reflow .portrait-visual .cover-keypoints{gap:14px}
+.deck.reflow .cover-map{padding:20px}.deck.reflow .cover-map-heading{font-size:1.5rem}.deck.reflow .cover-map-node p{font-size:1.13rem}
+.deck.reflow .cover-map-node{grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px}.deck.reflow .cover-map-node .concept-scene{width:52px}
+.deck.reflow .cover-map-cycle .cover-map-nodes,.deck.reflow .cover-map-matrix .cover-map-nodes{grid-template-columns:1fr}
+.deck.reflow .cover-map-cycle .cover-map-node,.deck.reflow .cover-map-matrix .cover-map-node{min-height:0;grid-template-columns:52px minmax(0,1fr)}
+.deck.reflow .cover-signature span{font-size:1rem}
+@media print{.cover-visual,.cover-map{print-color-adjust:exact}.cover-signature{break-inside:avoid}}

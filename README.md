@@ -14,7 +14,11 @@ The exit control on presentation slides returns to the presentation library. Sou
 
 Each presentation has a permanent reference number, shown on its library card, cover, and slide footers. Search for a number such as `2` or `#002` to find it. Use these numbers when requesting edits or removal. Numbers are never reassigned or renumbered; gaps are intentional. When versions are combined, their original numbers and URLs lead to the combined presentation. [The reference register](presentations/references.json) records those mappings. Assign new presentations the next unused number above the register’s highest number.
 
+Removed presentations keep their numbers reserved. Their entries in the reference register are marked `removed`.
+
 The converted collection uses the PATHS navy, silver, and cyan palette, the supplied Nepantla Innovation logo, illustrated infographics, and editable diagrams. Original usable graphics and videos remain included. Distinct content from duplicate versions is combined, with relevant notes on each slide.
+
+Each cover leads with its presentation’s subject artwork and uses a small brand signature. Related graphics from an original slide stay together in a complete composition. Detached ornaments are replaced with teaching diagrams whose labels and explanations remain editable text. Complete source visuals and retained animations can be opened at full size.
 
 ## Creating a deck
 
