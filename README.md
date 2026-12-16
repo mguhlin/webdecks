@@ -2,6 +2,7 @@
 
 Presentations for teaching, learning, and leadership by Miguel Guhlin, Founder/CEO of Nepantla Innovation, and the open Web Deck v5 presentation framework.
 
+- **[Try the five Portable Markdown samples](https://mguhlin.github.io/webdecks/pmd-samples/)** — original-layout PDFs and editable PMD documents.
 - **[Browse the presentation library](https://mguhlin.github.io/webdecks/presentations/)** — search the collection or filter by topic.
 - **[Open PATHS](https://mguhlin.github.io/webdecks/decks/paths.html)** — evaluating AI tools for the classroom, with the reference infographic.
 - **[Get the framework](https://mguhlin.github.io/webdecks/#framework)** — starter deck, shared assets, and authoring instructions.

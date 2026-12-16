@@ -1,0 +1,52 @@
+[
+  {
+    "number": 13,
+    "title": "The Three Little Pigs",
+    "originalSlides": 22,
+    "cleanSlides": 22,
+    "pmdPages": 22,
+    "pmd": "files/013-three-little-pigs.pmd",
+    "pdf": "files/013-three-little-pigs-original-slides.pdf",
+    "preview": "previews/013.webp"
+  },
+  {
+    "number": 30,
+    "title": "AI Prompting Guide",
+    "originalSlides": 65,
+    "cleanSlides": 60,
+    "pmdPages": 79,
+    "pmd": "files/030-ai-prompting-guide.pmd",
+    "pdf": "files/030-ai-prompting-guide-original-slides.pdf",
+    "preview": "previews/030.webp"
+  },
+  {
+    "number": 107,
+    "title": "AI Chatbots Three Ideas",
+    "originalSlides": 7,
+    "cleanSlides": 7,
+    "pmdPages": 7,
+    "pmd": "files/107-ai-chatbots-three-ideas.pmd",
+    "pdf": "files/107-ai-chatbots-three-ideas-original-slides.pdf",
+    "preview": "previews/107.webp"
+  },
+  {
+    "number": 175,
+    "title": "Your New Research Assistant Perplexity",
+    "originalSlides": 40,
+    "cleanSlides": 39,
+    "pmdPages": 47,
+    "pmd": "files/175-perplexity-research-assistant.pmd",
+    "pdf": "files/175-perplexity-research-assistant-original-slides.pdf",
+    "preview": "previews/175.webp"
+  },
+  {
+    "number": 233,
+    "title": "Bringing Perplexity into Your Classroom",
+    "originalSlides": 25,
+    "cleanSlides": 24,
+    "pmdPages": 29,
+    "pmd": "files/233-perplexity-in-your-classroom.pmd",
+    "pdf": "files/233-perplexity-in-your-classroom-original-slides.pdf",
+    "preview": "previews/233.webp"
+  }
+]

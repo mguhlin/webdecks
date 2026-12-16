@@ -11,7 +11,7 @@ PATTERNS = {
     'AWS access key ID': re.compile(r'\b(?:AKIA|ASIA)[A-Z0-9]{16}\b'),
     'AWS signed URL': re.compile(r'(?i)x-amz-(?:credential|security-token|signature)\s*='),
 }
-SUFFIXES = {'.html', '.json', '.js', '.css', '.md', '.txt', '.vtt', '.yaml', '.yml'}
+SUFFIXES = {'.html', '.json', '.js', '.css', '.md', '.txt', '.vtt', '.yaml', '.yml', '.pmd'}
 
 def violations(text):
     normalized = unquote(html.unescape(text))
