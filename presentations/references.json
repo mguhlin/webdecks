@@ -40,17 +40,11 @@
   },
   {
     "number": 7,
-    "originalSlug": "2025-setting-up-local-ai-3041114",
-    "canonicalNumber": 8,
-    "title": "2025 Setting Up Local AI",
-    "href": "decks/2025-setting-up-local-ai-b517899.html"
+    "status": "removed"
   },
   {
     "number": 8,
-    "originalSlug": "2025-setting-up-local-ai-b517899",
-    "canonicalNumber": 8,
-    "title": "2025 Setting Up Local AI",
-    "href": "decks/2025-setting-up-local-ai-b517899.html"
+    "status": "removed"
   },
   {
     "number": 9,
@@ -75,10 +69,7 @@
   },
   {
     "number": 12,
-    "originalSlug": "3-keys-to-ai-prompt-engineering-4ead2bb",
-    "canonicalNumber": 12,
-    "title": "3 Keys to AI Prompt Engineering",
-    "href": "decks/3-keys-to-ai-prompt-engineering-4ead2bb.html"
+    "status": "removed"
   },
   {
     "number": 13,
@@ -103,24 +94,15 @@
   },
   {
     "number": 16,
-    "originalSlug": "5-ways-padlet-ai-transforms-classroom-collaboration-5ee9ccd",
-    "canonicalNumber": 16,
-    "title": "5 Ways Padlet AI Transforms Classroom Collaboration",
-    "href": "decks/5-ways-padlet-ai-transforms-classroom-collaboration-5ee9ccd.html"
+    "status": "removed"
   },
   {
     "number": 17,
-    "originalSlug": "advanced-ai-for-association-staff-ec3dbd8",
-    "canonicalNumber": 17,
-    "title": "Advanced AI for Association Staff",
-    "href": "decks/advanced-ai-for-association-staff-ec3dbd8.html"
+    "status": "removed"
   },
   {
     "number": 18,
-    "originalSlug": "ai-chatbot-showdown-b0225d2",
-    "canonicalNumber": 18,
-    "title": "AI Chatbot Showdown",
-    "href": "decks/ai-chatbot-showdown-b0225d2.html"
+    "status": "removed"
   },
   {
     "number": 19,
@@ -131,24 +113,15 @@
   },
   {
     "number": 20,
-    "originalSlug": "ai-dice-debrief-2971cf6",
-    "canonicalNumber": 20,
-    "title": "AI DIce Debrief",
-    "href": "decks/ai-dice-debrief-2971cf6.html"
+    "status": "removed"
   },
   {
     "number": 21,
-    "originalSlug": "ai-guiderails-79651fc",
-    "canonicalNumber": 21,
-    "title": "AI Guiderails",
-    "href": "decks/ai-guiderails-79651fc.html"
+    "status": "removed"
   },
   {
     "number": 22,
-    "originalSlug": "ai-in-education-journey-intro-4a4c1db",
-    "canonicalNumber": 22,
-    "title": "AI in Education Journey Intro",
-    "href": "decks/ai-in-education-journey-intro-4a4c1db.html"
+    "status": "removed"
   },
   {
     "number": 23,
@@ -159,45 +132,27 @@
   },
   {
     "number": 24,
-    "originalSlug": "ai-in-education-planning-privacy-and-responsible-adoption-8524099",
-    "canonicalNumber": 24,
-    "title": "AI in Education Planning Privacy and Responsible Adoption",
-    "href": "decks/ai-in-education-planning-privacy-and-responsible-adoption-8524099.html"
+    "status": "removed"
   },
   {
     "number": 25,
-    "originalSlug": "ai-in-office-operations-and-strategic-planning-df434f4",
-    "canonicalNumber": 25,
-    "title": "AI in Office Operations and Strategic Planning",
-    "href": "decks/ai-in-office-operations-and-strategic-planning-df434f4.html"
+    "status": "removed"
   },
   {
     "number": 26,
-    "originalSlug": "ai-intro-0579098",
-    "canonicalNumber": 26,
-    "title": "AI Intro",
-    "href": "decks/ai-intro-0579098.html"
+    "status": "removed"
   },
   {
     "number": 27,
-    "originalSlug": "ai-knowledge-stack-composition-620a5ba",
-    "canonicalNumber": 27,
-    "title": "AI Knowledge Stack Composition",
-    "href": "decks/ai-knowledge-stack-composition-620a5ba.html"
+    "status": "removed"
   },
   {
     "number": 28,
-    "originalSlug": "ai-policy-for-georgetown-isd-embracing-innovation-responsibly-a850d77",
-    "canonicalNumber": 28,
-    "title": "AI Policy for Georgetown ISD Embracing Innovation Responsibly",
-    "href": "decks/ai-policy-for-georgetown-isd-embracing-innovation-responsibly-a850d77.html"
+    "status": "removed"
   },
   {
     "number": 29,
-    "originalSlug": "ai-powered-data-visualization-in-education-094d9ec",
-    "canonicalNumber": 29,
-    "title": "AI Powered Data Visualization in Education",
-    "href": "decks/ai-powered-data-visualization-in-education-094d9ec.html"
+    "status": "removed"
   },
   {
     "number": 30,
@@ -208,10 +163,7 @@
   },
   {
     "number": 31,
-    "originalSlug": "ai-six-step-problem-solving-process-1fe9b6e",
-    "canonicalNumber": 31,
-    "title": "AI Six Step Problem Solving Process",
-    "href": "decks/ai-six-step-problem-solving-process-1fe9b6e.html"
+    "status": "removed"
   },
   {
     "number": 32,
@@ -222,38 +174,23 @@
   },
   {
     "number": 33,
-    "originalSlug": "ai-tools-for-it-professionals-bf160b2",
-    "canonicalNumber": 33,
-    "title": "AI Tools for IT Professionals",
-    "href": "decks/ai-tools-for-it-professionals-bf160b2.html"
+    "status": "removed"
   },
   {
     "number": 34,
-    "originalSlug": "ai-tools-revolutionizing-the-texas-land-title-industry-ce3bcaa",
-    "canonicalNumber": 34,
-    "title": "AI Tools Revolutionizing the Texas Land Title Industry",
-    "href": "decks/ai-tools-revolutionizing-the-texas-land-title-industry-ce3bcaa.html"
+    "status": "removed"
   },
   {
     "number": 35,
-    "originalSlug": "ai-udl-ai-boosts-learning-1b7f922",
-    "canonicalNumber": 35,
-    "title": "AI UDL - AI Boosts Learning",
-    "href": "decks/ai-udl-ai-boosts-learning-1b7f922.html"
+    "status": "removed"
   },
   {
     "number": 36,
-    "originalSlug": "ai-empowered-educator-fc52acc",
-    "canonicalNumber": 36,
-    "title": "AI-Empowered Educator",
-    "href": "decks/ai-empowered-educator-fc52acc.html"
+    "status": "removed"
   },
   {
     "number": 37,
-    "originalSlug": "ai-powered-activities-and-tools-deb1bb5",
-    "canonicalNumber": 37,
-    "title": "AI-Powered Activities and Tools",
-    "href": "decks/ai-powered-activities-and-tools-deb1bb5.html"
+    "status": "removed"
   },
   {
     "number": 38,
@@ -1581,10 +1518,7 @@
   },
   {
     "number": 228,
-    "originalSlug": "tspra-intro-to-ai-84e638e",
-    "canonicalNumber": 26,
-    "title": "AI Intro",
-    "href": "decks/ai-intro-0579098.html"
+    "status": "removed"
   },
   {
     "number": 229,

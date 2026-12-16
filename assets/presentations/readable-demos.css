@@ -1,0 +1,34 @@
+/* Large text companions and focused recordings for the screen demos. */
+.demo-guide-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:stretch;flex:1;min-height:0}
+.demo-prompt{background:var(--topic-tint);border:1px solid var(--hair);border-left:5px solid var(--navy-md);border-radius:18px;padding:27px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.demo-prompt>p{font-size:23px;line-height:1.45;margin:0;color:var(--text)}
+.demo-prompt>.demo-label{font-size:18px;font-weight:700;color:var(--navy-md);margin-bottom:18px}
+.demo-ideas{display:grid;grid-template-rows:repeat(3,1fr);gap:16px;min-height:0}
+.demo-idea{display:flex;align-items:center;gap:19px;padding:19px;background:var(--topic-tint);border:1px solid var(--hair);border-radius:18px;min-height:0}
+.demo-idea-picture{width:86px;flex-shrink:0}.demo-idea-picture svg{display:block;width:100%;height:80px}
+.demo-idea h3{font:25px/1.15 var(--font-display);color:var(--navy);margin:0 0 8px}
+.demo-idea p{font-size:20px;line-height:1.35;margin:0;color:var(--text)}
+.kind-demo-video .slide-body{padding:32px 50px 19px}.kind-demo-video .slide-kicker{margin-bottom:8px}
+.kind-demo-video .slide-title{font-size:34px;margin-bottom:14px}
+.demo-player{display:flex;flex-direction:column;justify-content:center;gap:13px;flex:1;min-height:0}
+.demo-player video{display:block;width:100%;height:100%;max-height:482px;min-height:0;flex:1 1 0;object-fit:contain;background:#0b1d33;border-radius:16px}
+.demo-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-shrink:0;min-height:40px}
+.demo-chapters{display:flex;flex-wrap:wrap;gap:8px}
+.demo-chapters button,.demo-original{font:18px/1.2 var(--font-body);color:var(--navy);background:var(--topic-tint);border:1px solid var(--hair);border-radius:8px;padding:9px 11px;text-decoration:none}
+.demo-chapters button{cursor:pointer}.demo-chapters button span{font-size:16px;font-variant-numeric:tabular-nums;color:var(--slate)}
+.demo-chapters button[aria-current="step"]{background:var(--navy);color:white}.demo-chapters button[aria-current="step"] span{color:#c9e4f6}
+.demo-chapters button:hover,.demo-original:hover{border-color:var(--navy-md)}.demo-original{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.demo-print-poster{display:none}
+.demo-review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;flex:1;min-height:0}
+.demo-review-card{border:1px solid var(--hair);border-radius:20px;background:var(--topic-tint);padding:25px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.demo-review-card>div{height:180px;display:flex;align-items:center;justify-content:center}.demo-review-card svg{width:100%;height:175px}
+.demo-review-card h3{font:29px/1.15 var(--font-display);color:var(--navy);margin:0}.demo-review-card p{font-size:23px;line-height:1.4;margin:0;color:var(--text)}
+.deck.reflow .demo-guide-layout,.deck.reflow .demo-review-grid{display:flex;flex-direction:column;gap:20px}
+.deck.reflow .demo-prompt{padding:23px}.deck.reflow .demo-prompt>p{font-size:1.1rem}.deck.reflow .demo-prompt>.demo-label{font-size:1rem}
+.deck.reflow .demo-ideas{display:flex;flex-direction:column;gap:16px}.deck.reflow .demo-idea{padding:19px;gap:16px}
+.deck.reflow .demo-idea-picture{width:62px}.deck.reflow .demo-idea h3{font-size:1.3rem}.deck.reflow .demo-idea p{font-size:1rem}
+.deck.reflow .demo-player{display:flex;gap:18px}.deck.reflow .demo-player video{height:auto;max-height:none;flex:none;width:100%}
+.deck.reflow .demo-toolbar{display:flex;align-items:stretch;flex-direction:column;gap:17px}.deck.reflow .demo-chapters{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.deck.reflow .demo-chapters button,.deck.reflow .demo-original{font-size:1rem;min-height:46px}.deck.reflow .demo-chapters button span{font-size:.85rem}.deck.reflow .demo-original{text-align:center}
+.deck.reflow .demo-review-card{padding:24px;gap:16px}.deck.reflow .demo-review-card h3{font-size:1.5rem}.deck.reflow .demo-review-card p{font-size:1.1rem}
+@media print{.demo-player video,.demo-chapters{display:none}.demo-print-poster{display:block;max-height:470px;max-width:100%;width:auto;object-fit:contain;align-self:center;border-radius:12px}.demo-toolbar{justify-content:center}.demo-original{font-size:18px}.kind-demo-video .slide-body{padding:32px 50px 19px}}
